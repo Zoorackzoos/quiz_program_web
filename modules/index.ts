@@ -24,6 +24,7 @@ import LinearAlgebraReciPractice from "./Linear-Algebra-reci-practice.json"
 import TestingMultiSelectChoice from "./testing-multi-select-choice.json"
 import csce469MidtermPacticeSecurity from "./csce-469-midterm-practice.json"
 import csce4692026RealQuestionsPractice from "./csce-469-2026-real-questions-practice.json"
+import csce4692026FinalQuestionsPractice from "./csce-469-final-practace.json";
 
 // -- Add every imported module to this array --
 // The order here is the order they appear on the home screen.
@@ -36,7 +37,8 @@ export const allModules: Module[] = [
     LinearAlgebraReciPractice as Module,
     TestingMultiSelectChoice as Module,
     csce469MidtermPacticeSecurity as Module,
-    csce4692026RealQuestionsPractice as Module
+    csce4692026RealQuestionsPractice as Module,
+    csce4692026FinalQuestionsPractice as Module
 
     // Add more modules here, e.g.:
     // myNewModule as Module,
