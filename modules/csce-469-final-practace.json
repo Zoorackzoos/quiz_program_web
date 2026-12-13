@@ -14,16 +14,16 @@
           "value": "A condition of freedom from risk or danger, never absolute"
         },
         {
-          "label": "A collection of hardware, software, policies, and procedures",
-          "value": "A collection of hardware, software, policies, and procedures"
+          "label": "Compliance with every applicable regulation",
+          "value": "Compliance with every applicable regulation"
         },
         {
           "label": "A guarantee that no incident will occur",
           "value": "A guarantee that no incident will occur"
         },
         {
-          "label": "Compliance with every applicable regulation",
-          "value": "Compliance with every applicable regulation"
+          "label": "A collection of hardware, software, policies, and procedures",
+          "value": "A collection of hardware, software, policies, and procedures"
         }
       ],
       "correctAnswer": "A condition of freedom from risk or danger, never absolute",
@@ -35,20 +35,20 @@
       "type": "multi-select",
       "choices": [
         {
-          "label": "Confidentiality",
-          "value": "confidentiality"
-        },
-        {
-          "label": "Integrity",
-          "value": "integrity"
-        },
-        {
           "label": "Availability",
           "value": "availability"
         },
         {
           "label": "Accountability",
           "value": "accountability"
+        },
+        {
+          "label": "Integrity",
+          "value": "integrity"
+        },
+        {
+          "label": "Confidentiality",
+          "value": "confidentiality"
         }
       ],
       "correctAnswer": "availability,confidentiality,integrity",
@@ -60,20 +60,20 @@
       "type": "multiple-choice",
       "choices": [
         {
-          "label": "Integrity",
-          "value": "Integrity"
-        },
-        {
           "label": "Confidentiality",
           "value": "Confidentiality"
         },
         {
-          "label": "Availability",
-          "value": "Availability"
+          "label": "Integrity",
+          "value": "Integrity"
         },
         {
           "label": "Resilience",
           "value": "Resilience"
+        },
+        {
+          "label": "Availability",
+          "value": "Availability"
         }
       ],
       "correctAnswer": "Integrity",
@@ -81,7 +81,7 @@
     },
     {
       "id": 4,
-      "prompt": "Complete the course risk relationship: risk = threat × _____.",
+      "prompt": "Complete the course risk relationship: risk = threat \u00d7 _____.",
       "type": "text",
       "correctAnswer": "impact",
       "explanation": "The slide defines risk as threat times the consequence to the targeted assets, namely impact. Source: Deck 03, slide 18."
@@ -96,16 +96,16 @@
           "value": "A vulnerability is a weakness; an exploit is a method that takes advantage of it"
         },
         {
+          "label": "They are interchangeable terms",
+          "value": "They are interchangeable terms"
+        },
+        {
           "label": "A vulnerability is an attack; an exploit is the damaged asset",
           "value": "A vulnerability is an attack; an exploit is the damaged asset"
         },
         {
           "label": "A vulnerability is the impact; an exploit is the probability of attack",
           "value": "A vulnerability is the impact; an exploit is the probability of attack"
-        },
-        {
-          "label": "They are interchangeable terms",
-          "value": "They are interchangeable terms"
         }
       ],
       "correctAnswer": "A vulnerability is a weakness; an exploit is a method that takes advantage of it",
@@ -146,16 +146,16 @@
           "value": "Outsourcing payment-card transactions to a third party"
         },
         {
+          "label": "Eliminating every asset",
+          "value": "Eliminating every asset"
+        },
+        {
           "label": "Turning off all security controls",
           "value": "Turning off all security controls"
         },
         {
           "label": "Accepting an unassessed risk",
           "value": "Accepting an unassessed risk"
-        },
-        {
-          "label": "Eliminating every asset",
-          "value": "Eliminating every asset"
         }
       ],
       "correctAnswer": "Outsourcing payment-card transactions to a third party",
@@ -167,16 +167,16 @@
       "type": "multiple-choice",
       "choices": [
         {
-          "label": "Accountability",
-          "value": "Accountability"
-        },
-        {
           "label": "Authorization",
           "value": "Authorization"
         },
         {
           "label": "Availability",
           "value": "Availability"
+        },
+        {
+          "label": "Accountability",
+          "value": "Accountability"
         },
         {
           "label": "Administration",
@@ -192,12 +192,12 @@
       "type": "multiple-choice",
       "choices": [
         {
-          "label": "No implicit trust is granted solely because of network location or asset ownership",
-          "value": "No implicit trust is granted solely because of network location or asset ownership"
-        },
-        {
           "label": "Internal-network users are trusted by default",
           "value": "Internal-network users are trusted by default"
+        },
+        {
+          "label": "No implicit trust is granted solely because of network location or asset ownership",
+          "value": "No implicit trust is granted solely because of network location or asset ownership"
         },
         {
           "label": "A perimeter firewall makes further authorization unnecessary",
@@ -232,12 +232,12 @@
           "value": "Ship default credentials for administrator convenience"
         },
         {
-          "label": "Enable all services so users can choose later",
-          "value": "Enable all services so users can choose later"
-        },
-        {
           "label": "Hide the default password in documentation",
           "value": "Hide the default password in documentation"
+        },
+        {
+          "label": "Enable all services so users can choose later",
+          "value": "Enable all services so users can choose later"
         }
       ],
       "correctAnswer": "Require password changes and make unnecessary features or open ports opt-in",
@@ -249,8 +249,8 @@
       "type": "multiple-choice",
       "choices": [
         {
-          "label": "Use multiple, layered countermeasures so one missed attack may be caught by another",
-          "value": "Use multiple, layered countermeasures so one missed attack may be caught by another"
+          "label": "Put every service on one trusted network",
+          "value": "Put every service on one trusted network"
         },
         {
           "label": "Rely on one exceptionally strong control",
@@ -261,8 +261,8 @@
           "value": "Hide implementation details as the only control"
         },
         {
-          "label": "Put every service on one trusted network",
-          "value": "Put every service on one trusted network"
+          "label": "Use multiple, layered countermeasures so one missed attack may be caught by another",
+          "value": "Use multiple, layered countermeasures so one missed attack may be caught by another"
         }
       ],
       "correctAnswer": "Use multiple, layered countermeasures so one missed attack may be caught by another",
@@ -274,20 +274,20 @@
       "type": "multiple-choice",
       "choices": [
         {
-          "label": "Being compliant does not necessarily mean being secure",
-          "value": "Being compliant does not necessarily mean being secure"
-        },
-        {
-          "label": "Compliance guarantees perfect security",
-          "value": "Compliance guarantees perfect security"
+          "label": "Compliance applies only to physical security",
+          "value": "Compliance applies only to physical security"
         },
         {
           "label": "Security makes all laws unnecessary",
           "value": "Security makes all laws unnecessary"
         },
         {
-          "label": "Compliance applies only to physical security",
-          "value": "Compliance applies only to physical security"
+          "label": "Being compliant does not necessarily mean being secure",
+          "value": "Being compliant does not necessarily mean being secure"
+        },
+        {
+          "label": "Compliance guarantees perfect security",
+          "value": "Compliance guarantees perfect security"
         }
       ],
       "correctAnswer": "Being compliant does not necessarily mean being secure",
@@ -303,12 +303,12 @@
           "value": "Never develop or use your own cryptography"
         },
         {
-          "label": "Always keep the algorithm secret",
-          "value": "Always keep the algorithm secret"
-        },
-        {
           "label": "Use the shortest possible key",
           "value": "Use the shortest possible key"
+        },
+        {
+          "label": "Always keep the algorithm secret",
+          "value": "Always keep the algorithm secret"
         },
         {
           "label": "Encrypt every message with a public key",
@@ -331,12 +331,12 @@
       "type": "multiple-choice",
       "choices": [
         {
-          "label": "The algorithm should be open, published, and available; keys provide secrecy",
-          "value": "The algorithm should be open, published, and available; keys provide secrecy"
-        },
-        {
           "label": "The algorithm must be secret but keys may be public",
           "value": "The algorithm must be secret but keys may be public"
+        },
+        {
+          "label": "The algorithm should be open, published, and available; keys provide secrecy",
+          "value": "The algorithm should be open, published, and available; keys provide secrecy"
         },
         {
           "label": "Both algorithm and key must be secret",
@@ -356,10 +356,6 @@
       "type": "multiple-choice",
       "choices": [
         {
-          "label": "Ciphertext-only",
-          "value": "Ciphertext-only"
-        },
-        {
           "label": "Known-plaintext",
           "value": "Known-plaintext"
         },
@@ -370,6 +366,10 @@
         {
           "label": "Chosen-ciphertext",
           "value": "Chosen-ciphertext"
+        },
+        {
+          "label": "Ciphertext-only",
+          "value": "Ciphertext-only"
         }
       ],
       "correctAnswer": "Ciphertext-only",
@@ -377,17 +377,9 @@
     },
     {
       "id": 18,
-      "prompt": "Which is the deck’s sole example of unconditional security when properly generated, distributed, and used?",
+      "prompt": "Which is the deck\u2019s sole example of unconditional security when properly generated, distributed, and used?",
       "type": "multiple-choice",
       "choices": [
-        {
-          "label": "One-time pad",
-          "value": "One-time pad"
-        },
-        {
-          "label": "AES",
-          "value": "AES"
-        },
         {
           "label": "RSA",
           "value": "RSA"
@@ -395,6 +387,14 @@
         {
           "label": "SHA-3",
           "value": "SHA-3"
+        },
+        {
+          "label": "AES",
+          "value": "AES"
+        },
+        {
+          "label": "One-time pad",
+          "value": "One-time pad"
         }
       ],
       "correctAnswer": "One-time pad",
@@ -406,10 +406,6 @@
       "type": "multiple-choice",
       "choices": [
         {
-          "label": "Produce a fixed-length output from an arbitrary-length input",
-          "value": "Produce a fixed-length output from an arbitrary-length input"
-        },
-        {
           "label": "Recover an input exactly from a digest",
           "value": "Recover an input exactly from a digest"
         },
@@ -420,6 +416,10 @@
         {
           "label": "Hide a message inside an image",
           "value": "Hide a message inside an image"
+        },
+        {
+          "label": "Produce a fixed-length output from an arbitrary-length input",
+          "value": "Produce a fixed-length output from an arbitrary-length input"
         }
       ],
       "correctAnswer": "Produce a fixed-length output from an arbitrary-length input",
@@ -431,10 +431,6 @@
       "type": "multiple-choice",
       "choices": [
         {
-          "label": "Message integrity and sender authentication, not confidentiality",
-          "value": "Message integrity and sender authentication, not confidentiality"
-        },
-        {
           "label": "Confidentiality only",
           "value": "Confidentiality only"
         },
@@ -445,6 +441,10 @@
         {
           "label": "Key escrow",
           "value": "Key escrow"
+        },
+        {
+          "label": "Message integrity and sender authentication, not confidentiality",
+          "value": "Message integrity and sender authentication, not confidentiality"
         }
       ],
       "correctAnswer": "Message integrity and sender authentication, not confidentiality",
@@ -456,12 +456,12 @@
       "type": "multiple-choice",
       "choices": [
         {
-          "label": "Asymmetric cryptography is much slower, so symmetric crypto protects message traffic",
-          "value": "Asymmetric cryptography is much slower, so symmetric crypto protects message traffic"
-        },
-        {
           "label": "Symmetric cryptography cannot encrypt messages",
           "value": "Symmetric cryptography cannot encrypt messages"
+        },
+        {
+          "label": "Asymmetric cryptography is much slower, so symmetric crypto protects message traffic",
+          "value": "Asymmetric cryptography is much slower, so symmetric crypto protects message traffic"
         },
         {
           "label": "Public keys are always secret",
@@ -481,20 +481,20 @@
       "type": "multi-select",
       "choices": [
         {
-          "label": "Origin authentication",
-          "value": "authentication"
+          "label": "Confidentiality by itself",
+          "value": "confidentiality"
         },
         {
-          "label": "Integrity",
-          "value": "integrity"
+          "label": "Origin authentication",
+          "value": "authentication"
         },
         {
           "label": "Non-repudiation",
           "value": "nonrepudiation"
         },
         {
-          "label": "Confidentiality by itself",
-          "value": "confidentiality"
+          "label": "Integrity",
+          "value": "integrity"
         }
       ],
       "correctAnswer": "authentication,integrity,nonrepudiation",
@@ -506,20 +506,20 @@
       "type": "multiple-choice",
       "choices": [
         {
+          "label": "Eliminates the need for authentication",
+          "value": "Eliminates the need for authentication"
+        },
+        {
           "label": "Signs public keys or certificates so recipients can verify their integrity and binding",
           "value": "Signs public keys or certificates so recipients can verify their integrity and binding"
         },
         {
-          "label": "Keeps every user’s private key",
-          "value": "Keeps every user’s private key"
+          "label": "Keeps every user\u2019s private key",
+          "value": "Keeps every user\u2019s private key"
         },
         {
           "label": "Encrypts all application data with one global key",
           "value": "Encrypts all application data with one global key"
-        },
-        {
-          "label": "Eliminates the need for authentication",
-          "value": "Eliminates the need for authentication"
         }
       ],
       "correctAnswer": "Signs public keys or certificates so recipients can verify their integrity and binding",
@@ -539,12 +539,12 @@
           "value": "It lets the server decrypt the password"
         },
         {
-          "label": "It makes the hash algorithm secret",
-          "value": "It makes the hash algorithm secret"
-        },
-        {
           "label": "It replaces the need for a password",
           "value": "It replaces the need for a password"
+        },
+        {
+          "label": "It makes the hash algorithm secret",
+          "value": "It makes the hash algorithm secret"
         }
       ],
       "correctAnswer": "It makes dictionary attacks more expensive by varying the input to the public hash",
@@ -560,16 +560,16 @@
           "value": "Equivalent strength with much smaller keys, helpful for less powerful IoT devices"
         },
         {
+          "label": "It is unconditionally secure",
+          "value": "It is unconditionally secure"
+        },
+        {
           "label": "It requires no key management",
           "value": "It requires no key management"
         },
         {
           "label": "It is a symmetric cipher",
           "value": "It is a symmetric cipher"
-        },
-        {
-          "label": "It is unconditionally secure",
-          "value": "It is unconditionally secure"
         }
       ],
       "correctAnswer": "Equivalent strength with much smaller keys, helpful for less powerful IoT devices",
@@ -581,12 +581,12 @@
       "type": "multi-select",
       "choices": [
         {
-          "label": "Objects",
-          "value": "objects"
-        },
-        {
           "label": "Operations",
           "value": "operations"
+        },
+        {
+          "label": "Objects",
+          "value": "objects"
         },
         {
           "label": "Attributes",
@@ -606,16 +606,16 @@
       "type": "multiple-choice",
       "choices": [
         {
-          "label": "Verify digitally signed public-key certificates from a trusted KDC/CA",
-          "value": "Verify digitally signed public-key certificates from a trusted KDC/CA"
-        },
-        {
           "label": "Use an unsigned public-key directory",
           "value": "Use an unsigned public-key directory"
         },
         {
           "label": "Turn off all logging",
           "value": "Turn off all logging"
+        },
+        {
+          "label": "Verify digitally signed public-key certificates from a trusted KDC/CA",
+          "value": "Verify digitally signed public-key certificates from a trusted KDC/CA"
         },
         {
           "label": "Use only a longer plaintext message",
@@ -631,20 +631,20 @@
       "type": "multiple-choice",
       "choices": [
         {
-          "label": "The complete set of possible vulnerabilities is generally unknown",
-          "value": "The complete set of possible vulnerabilities is generally unknown"
-        },
-        {
-          "label": "Security has no requirements",
-          "value": "Security has no requirements"
+          "label": "Security affects only source code",
+          "value": "Security affects only source code"
         },
         {
           "label": "Performance cannot be measured",
           "value": "Performance cannot be measured"
         },
         {
-          "label": "Security affects only source code",
-          "value": "Security affects only source code"
+          "label": "The complete set of possible vulnerabilities is generally unknown",
+          "value": "The complete set of possible vulnerabilities is generally unknown"
+        },
+        {
+          "label": "Security has no requirements",
+          "value": "Security has no requirements"
         }
       ],
       "correctAnswer": "The complete set of possible vulnerabilities is generally unknown",
@@ -656,20 +656,20 @@
       "type": "multiple-choice",
       "choices": [
         {
-          "label": "Static program analysis",
-          "value": "Static program analysis"
-        },
-        {
-          "label": "Dynamic program analysis",
-          "value": "Dynamic program analysis"
+          "label": "Penetration testing only",
+          "value": "Penetration testing only"
         },
         {
           "label": "Adaptive mechanisms",
           "value": "Adaptive mechanisms"
         },
         {
-          "label": "Penetration testing only",
-          "value": "Penetration testing only"
+          "label": "Static program analysis",
+          "value": "Static program analysis"
+        },
+        {
+          "label": "Dynamic program analysis",
+          "value": "Dynamic program analysis"
         }
       ],
       "correctAnswer": "Static program analysis",
@@ -681,12 +681,12 @@
       "type": "multiple-choice",
       "choices": [
         {
-          "label": "Dynamic program analysis",
-          "value": "Dynamic program analysis"
-        },
-        {
           "label": "Static program analysis",
           "value": "Static program analysis"
+        },
+        {
+          "label": "Dynamic program analysis",
+          "value": "Dynamic program analysis"
         },
         {
           "label": "Formal verification only",
@@ -706,20 +706,20 @@
       "type": "multiple-choice",
       "choices": [
         {
-          "label": "Formal verification",
-          "value": "Formal verification"
-        },
-        {
-          "label": "Fuzzing",
-          "value": "Fuzzing"
-        },
-        {
           "label": "Network segmentation",
           "value": "Network segmentation"
         },
         {
+          "label": "Formal verification",
+          "value": "Formal verification"
+        },
+        {
           "label": "Role mining",
           "value": "Role mining"
+        },
+        {
+          "label": "Fuzzing",
+          "value": "Fuzzing"
         }
       ],
       "correctAnswer": "Formal verification",
@@ -731,16 +731,16 @@
       "type": "multiple-choice",
       "choices": [
         {
+          "label": "A ciphertext-only attack",
+          "value": "A ciphertext-only attack"
+        },
+        {
           "label": "Adaptive mechanisms",
           "value": "Adaptive mechanisms"
         },
         {
           "label": "Static analysis",
           "value": "Static analysis"
-        },
-        {
-          "label": "A ciphertext-only attack",
-          "value": "A ciphertext-only attack"
         },
         {
           "label": "Mandatory access control",
@@ -781,28 +781,28 @@
       "type": "multi-select",
       "choices": [
         {
+          "label": "Software patching",
+          "value": "patching"
+        },
+        {
           "label": "Security requirements",
           "value": "requirements"
-        },
-        {
-          "label": "Threat modeling",
-          "value": "threatmodeling"
-        },
-        {
-          "label": "Security architecture",
-          "value": "architecture"
-        },
-        {
-          "label": "Validation and verification",
-          "value": "vv"
         },
         {
           "label": "Penetration testing",
           "value": "pentesting"
         },
         {
-          "label": "Software patching",
-          "value": "patching"
+          "label": "Threat modeling",
+          "value": "threatmodeling"
+        },
+        {
+          "label": "Validation and verification",
+          "value": "vv"
+        },
+        {
+          "label": "Security architecture",
+          "value": "architecture"
         }
       ],
       "correctAnswer": "architecture,patching,pentesting,requirements,threatmodeling,vv",
@@ -810,7 +810,7 @@
     },
     {
       "id": 35,
-      "prompt": "What is the first step in Microsoft’s six-step application threat-modeling process?",
+      "prompt": "What is the first step in Microsoft\u2019s six-step application threat-modeling process?",
       "type": "text",
       "correctAnswer": "identify assets",
       "explanation": "The first step is to identify the valuable assets the system must protect. Source: Deck 05, slide 36."
@@ -821,12 +821,12 @@
       "type": "multiple-choice",
       "choices": [
         {
-          "label": "Subsystems, trust boundaries, and data flow",
-          "value": "Subsystems, trust boundaries, and data flow"
-        },
-        {
           "label": "Only user-interface colors",
           "value": "Only user-interface colors"
+        },
+        {
+          "label": "Subsystems, trust boundaries, and data flow",
+          "value": "Subsystems, trust boundaries, and data flow"
         },
         {
           "label": "Only source-file names",
@@ -846,20 +846,20 @@
       "type": "multiple-choice",
       "choices": [
         {
-          "label": "Protection, detection, and recovery",
-          "value": "Protection, detection, and recovery"
-        },
-        {
           "label": "Confidentiality, performance, and cost",
           "value": "Confidentiality, performance, and cost"
         },
         {
-          "label": "Scanning, encryption, and compliance",
-          "value": "Scanning, encryption, and compliance"
-        },
-        {
           "label": "People, product, and profit",
           "value": "People, product, and profit"
+        },
+        {
+          "label": "Protection, detection, and recovery",
+          "value": "Protection, detection, and recovery"
+        },
+        {
+          "label": "Scanning, encryption, and compliance",
+          "value": "Scanning, encryption, and compliance"
         }
       ],
       "correctAnswer": "Protection, detection, and recovery",
@@ -871,20 +871,20 @@
       "type": "multiple-choice",
       "choices": [
         {
-          "label": "Authorization, accountability, and non-repudiation",
-          "value": "Authorization, accountability, and non-repudiation"
+          "label": "Writing a public vulnerability report",
+          "value": "Writing a public vulnerability report"
         },
         {
-          "label": "Restoring a damaged system",
-          "value": "Restoring a damaged system"
+          "label": "Authorization, accountability, and non-repudiation",
+          "value": "Authorization, accountability, and non-repudiation"
         },
         {
           "label": "Monitoring a manifestation of a threat",
           "value": "Monitoring a manifestation of a threat"
         },
         {
-          "label": "Writing a public vulnerability report",
-          "value": "Writing a public vulnerability report"
+          "label": "Restoring a damaged system",
+          "value": "Restoring a damaged system"
         }
       ],
       "correctAnswer": "Authorization, accountability, and non-repudiation",
@@ -904,12 +904,12 @@
           "value": "False negative"
         },
         {
-          "label": "Threat realization",
-          "value": "Threat realization"
-        },
-        {
           "label": "Formal proof",
           "value": "Formal proof"
+        },
+        {
+          "label": "Threat realization",
+          "value": "Threat realization"
         }
       ],
       "correctAnswer": "False positive",
@@ -921,20 +921,20 @@
       "type": "multiple-choice",
       "choices": [
         {
-          "label": "They over-approximate software behavior",
-          "value": "They over-approximate software behavior"
-        },
-        {
-          "label": "They execute too few test cases",
-          "value": "They execute too few test cases"
+          "label": "They require no implementation logic",
+          "value": "They require no implementation logic"
         },
         {
           "label": "They always use random input",
           "value": "They always use random input"
         },
         {
-          "label": "They require no implementation logic",
-          "value": "They require no implementation logic"
+          "label": "They execute too few test cases",
+          "value": "They execute too few test cases"
+        },
+        {
+          "label": "They over-approximate software behavior",
+          "value": "They over-approximate software behavior"
         }
       ],
       "correctAnswer": "They over-approximate software behavior",
@@ -946,20 +946,20 @@
       "type": "multiple-choice",
       "choices": [
         {
-          "label": "They under-approximate software behavior",
-          "value": "They under-approximate software behavior"
-        },
-        {
-          "label": "They analyze every possible execution",
-          "value": "They analyze every possible execution"
+          "label": "They always produce formal guarantees",
+          "value": "They always produce formal guarantees"
         },
         {
           "label": "They do not run the system",
           "value": "They do not run the system"
         },
         {
-          "label": "They always produce formal guarantees",
-          "value": "They always produce formal guarantees"
+          "label": "They under-approximate software behavior",
+          "value": "They under-approximate software behavior"
+        },
+        {
+          "label": "They analyze every possible execution",
+          "value": "They analyze every possible execution"
         }
       ],
       "correctAnswer": "They under-approximate software behavior",
@@ -971,20 +971,20 @@
       "type": "multiple-choice",
       "choices": [
         {
-          "label": "White-box penetration testing",
-          "value": "White-box penetration testing"
+          "label": "Passive DNS",
+          "value": "Passive DNS"
         },
         {
           "label": "Black-box penetration testing",
           "value": "Black-box penetration testing"
         },
         {
-          "label": "Blind backup testing",
-          "value": "Blind backup testing"
+          "label": "White-box penetration testing",
+          "value": "White-box penetration testing"
         },
         {
-          "label": "Passive DNS",
-          "value": "Passive DNS"
+          "label": "Blind backup testing",
+          "value": "Blind backup testing"
         }
       ],
       "correctAnswer": "White-box penetration testing",
@@ -996,16 +996,16 @@
       "type": "multiple-choice",
       "choices": [
         {
+          "label": "Encrypts database rows",
+          "value": "Encrypts database rows"
+        },
+        {
           "label": "Feeds public interfaces random, semi-random, and malformed inputs rapidly",
           "value": "Feeds public interfaces random, semi-random, and malformed inputs rapidly"
         },
         {
           "label": "Proves code mathematically correct",
           "value": "Proves code mathematically correct"
-        },
-        {
-          "label": "Encrypts database rows",
-          "value": "Encrypts database rows"
         },
         {
           "label": "Assigns users to roles",
@@ -1021,20 +1021,20 @@
       "type": "multiple-choice",
       "choices": [
         {
-          "label": "Identification uniquely names an entity; authentication proves the asserted identity is genuine",
-          "value": "Identification uniquely names an entity; authentication proves the asserted identity is genuine"
+          "label": "They have identical meanings",
+          "value": "They have identical meanings"
         },
         {
-          "label": "Identification grants permissions; authentication revokes them",
-          "value": "Identification grants permissions; authentication revokes them"
+          "label": "Identification uniquely names an entity; authentication proves the asserted identity is genuine",
+          "value": "Identification uniquely names an entity; authentication proves the asserted identity is genuine"
         },
         {
           "label": "Identification encrypts data; authentication decrypts it",
           "value": "Identification encrypts data; authentication decrypts it"
         },
         {
-          "label": "They have identical meanings",
-          "value": "They have identical meanings"
+          "label": "Identification grants permissions; authentication revokes them",
+          "value": "Identification grants permissions; authentication revokes them"
         }
       ],
       "correctAnswer": "Identification uniquely names an entity; authentication proves the asserted identity is genuine",
@@ -1046,10 +1046,6 @@
       "type": "multiple-choice",
       "choices": [
         {
-          "label": "It is single-factor authentication based on something known and is commonly exposed, guessed, or cracked",
-          "value": "It is single-factor authentication based on something known and is commonly exposed, guessed, or cracked"
-        },
-        {
           "label": "It uses too many independent factors",
           "value": "It uses too many independent factors"
         },
@@ -1060,6 +1056,10 @@
         {
           "label": "It is based on a private key",
           "value": "It is based on a private key"
+        },
+        {
+          "label": "It is single-factor authentication based on something known and is commonly exposed, guessed, or cracked",
+          "value": "It is single-factor authentication based on something known and is commonly exposed, guessed, or cracked"
         }
       ],
       "correctAnswer": "It is single-factor authentication based on something known and is commonly exposed, guessed, or cracked",
@@ -1071,20 +1071,20 @@
       "type": "multiple-choice",
       "choices": [
         {
-          "label": "A public/private key-pair asymmetric cryptosystem",
-          "value": "A public/private key-pair asymmetric cryptosystem"
-        },
-        {
           "label": "A shared password database",
           "value": "A shared password database"
         },
         {
-          "label": "A plaintext SMS-only credential",
-          "value": "A plaintext SMS-only credential"
-        },
-        {
           "label": "A one-time pad",
           "value": "A one-time pad"
+        },
+        {
+          "label": "A public/private key-pair asymmetric cryptosystem",
+          "value": "A public/private key-pair asymmetric cryptosystem"
+        },
+        {
+          "label": "A plaintext SMS-only credential",
+          "value": "A plaintext SMS-only credential"
         }
       ],
       "correctAnswer": "A public/private key-pair asymmetric cryptosystem",
@@ -1100,16 +1100,16 @@
           "value": "know"
         },
         {
-          "label": "Something you have/use",
-          "value": "have"
-        },
-        {
           "label": "Something you are",
           "value": "are"
         },
         {
           "label": "Something you prefer",
           "value": "prefer"
+        },
+        {
+          "label": "Something you have/use",
+          "value": "have"
         }
       ],
       "correctAnswer": "are,have,know",
@@ -1121,8 +1121,8 @@
       "type": "multiple-choice",
       "choices": [
         {
-          "label": "They can be intercepted or viewed, face device malware/spoofing risks, and need connectivity",
-          "value": "They can be intercepted or viewed, face device malware/spoofing risks, and need connectivity"
+          "label": "They are a biometric factor",
+          "value": "They are a biometric factor"
         },
         {
           "label": "They require an HSM for every login",
@@ -1133,8 +1133,8 @@
           "value": "They make phishing impossible"
         },
         {
-          "label": "They are a biometric factor",
-          "value": "They are a biometric factor"
+          "label": "They can be intercepted or viewed, face device malware/spoofing risks, and need connectivity",
+          "value": "They can be intercepted or viewed, face device malware/spoofing risks, and need connectivity"
         }
       ],
       "correctAnswer": "They can be intercepted or viewed, face device malware/spoofing risks, and need connectivity",
@@ -1146,20 +1146,20 @@
       "type": "multiple-choice",
       "choices": [
         {
-          "label": "A standard browser/platform web API for FIDO authentication",
-          "value": "A standard browser/platform web API for FIDO authentication"
-        },
-        {
-          "label": "A DNS encryption protocol",
-          "value": "A DNS encryption protocol"
-        },
-        {
           "label": "A database tokenization vault",
           "value": "A database tokenization vault"
         },
         {
           "label": "A network firewall rule language",
           "value": "A network firewall rule language"
+        },
+        {
+          "label": "A DNS encryption protocol",
+          "value": "A DNS encryption protocol"
+        },
+        {
+          "label": "A standard browser/platform web API for FIDO authentication",
+          "value": "A standard browser/platform web API for FIDO authentication"
         }
       ],
       "correctAnswer": "A standard browser/platform web API for FIDO authentication",
@@ -1175,16 +1175,16 @@
           "value": "Do not transmit/store raw biometrics; generate biometric hashes locally where possible"
         },
         {
+          "label": "Never account for false positives or negatives",
+          "value": "Never account for false positives or negatives"
+        },
+        {
           "label": "Store raw biometric recordings in a public database",
           "value": "Store raw biometric recordings in a public database"
         },
         {
           "label": "Use raw biometrics as a reusable password",
           "value": "Use raw biometrics as a reusable password"
-        },
-        {
-          "label": "Never account for false positives or negatives",
-          "value": "Never account for false positives or negatives"
         }
       ],
       "correctAnswer": "Do not transmit/store raw biometrics; generate biometric hashes locally where possible",
@@ -1200,16 +1200,16 @@
           "value": "An active entity that interacts with a passive object"
         },
         {
+          "label": "A log entry only",
+          "value": "A log entry only"
+        },
+        {
           "label": "A passive file or database",
           "value": "A passive file or database"
         },
         {
           "label": "A list of firewall rules",
           "value": "A list of firewall rules"
-        },
-        {
-          "label": "A log entry only",
-          "value": "A log entry only"
         }
       ],
       "correctAnswer": "An active entity that interacts with a passive object",
@@ -1217,17 +1217,9 @@
     },
     {
       "id": 52,
-      "prompt": "What are privileges in the deck’s terminology?",
+      "prompt": "What are privileges in the deck\u2019s terminology?",
       "type": "multiple-choice",
       "choices": [
-        {
-          "label": "The union of rights and permissions",
-          "value": "The union of rights and permissions"
-        },
-        {
-          "label": "Only file-read permissions",
-          "value": "Only file-read permissions"
-        },
         {
           "label": "A type of biometric template",
           "value": "A type of biometric template"
@@ -1235,6 +1227,14 @@
         {
           "label": "A public-key certificate",
           "value": "A public-key certificate"
+        },
+        {
+          "label": "Only file-read permissions",
+          "value": "Only file-read permissions"
+        },
+        {
+          "label": "The union of rights and permissions",
+          "value": "The union of rights and permissions"
         }
       ],
       "correctAnswer": "The union of rights and permissions",
@@ -1250,16 +1250,16 @@
           "value": "preventative"
         },
         {
-          "label": "Detective",
-          "value": "detective"
-        },
-        {
           "label": "Corrective",
           "value": "corrective"
         },
         {
           "label": "Predictive",
           "value": "predictive"
+        },
+        {
+          "label": "Detective",
+          "value": "detective"
         }
       ],
       "correctAnswer": "corrective,detective,preventative",
@@ -1275,16 +1275,16 @@
           "value": "The object owner, who can grant, change, or revoke permissions"
         },
         {
-          "label": "A mandatory hierarchical label only",
-          "value": "A mandatory hierarchical label only"
-        },
-        {
           "label": "A real-time geolocation engine only",
           "value": "A real-time geolocation engine only"
         },
         {
           "label": "A certification authority",
           "value": "A certification authority"
+        },
+        {
+          "label": "A mandatory hierarchical label only",
+          "value": "A mandatory hierarchical label only"
         }
       ],
       "correctAnswer": "The object owner, who can grant, change, or revoke permissions",
@@ -1296,20 +1296,20 @@
       "type": "multiple-choice",
       "choices": [
         {
-          "label": "The subject clearance must dominate the object sensitivity label",
-          "value": "The subject clearance must dominate the object sensitivity label"
-        },
-        {
-          "label": "The object owner must personally approve every request",
-          "value": "The object owner must personally approve every request"
-        },
-        {
           "label": "The user must have only one role",
           "value": "The user must have only one role"
         },
         {
           "label": "The endpoint must be on public Wi-Fi",
           "value": "The endpoint must be on public Wi-Fi"
+        },
+        {
+          "label": "The object owner must personally approve every request",
+          "value": "The object owner must personally approve every request"
+        },
+        {
+          "label": "The subject clearance must dominate the object sensitivity label",
+          "value": "The subject clearance must dominate the object sensitivity label"
         }
       ],
       "correctAnswer": "The subject clearance must dominate the object sensitivity label",
@@ -1325,20 +1325,20 @@
           "value": "No read-up and no write-down"
         },
         {
+          "label": "Write any label after hashing",
+          "value": "Write any label after hashing"
+        },
+        {
           "label": "No read-down and no write-up",
           "value": "No read-down and no write-up"
         },
         {
           "label": "Read any label after login",
           "value": "Read any label after login"
-        },
-        {
-          "label": "Write any label after hashing",
-          "value": "Write any label after hashing"
         }
       ],
       "correctAnswer": "No read-up and no write-down",
-      "explanation": "Bell-LaPadula’s simple property forbids read-up and its star property forbids write-down to preserve confidentiality. Source: Deck 07, slide 38."
+      "explanation": "Bell-LaPadula\u2019s simple property forbids read-up and its star property forbids write-down to preserve confidentiality. Source: Deck 07, slide 38."
     },
     {
       "id": 57,
@@ -1346,20 +1346,20 @@
       "type": "multiple-choice",
       "choices": [
         {
-          "label": "No read-down and no write-up",
-          "value": "No read-down and no write-up"
-        },
-        {
-          "label": "No read-up and no write-down",
-          "value": "No read-up and no write-down"
-        },
-        {
           "label": "No encryption and no logging",
           "value": "No encryption and no logging"
         },
         {
           "label": "No authentication and no authorization",
           "value": "No authentication and no authorization"
+        },
+        {
+          "label": "No read-down and no write-up",
+          "value": "No read-down and no write-up"
+        },
+        {
+          "label": "No read-up and no write-down",
+          "value": "No read-up and no write-down"
         }
       ],
       "correctAnswer": "No read-down and no write-up",
@@ -1371,23 +1371,23 @@
       "type": "multiple-choice",
       "choices": [
         {
-          "label": "Conflicts of interest based on a subject’s previous access",
-          "value": "Conflicts of interest based on a subject’s previous access"
+          "label": "DDoS bandwidth exhaustion",
+          "value": "DDoS bandwidth exhaustion"
         },
         {
           "label": "Disk encryption performance",
           "value": "Disk encryption performance"
         },
         {
-          "label": "DDoS bandwidth exhaustion",
-          "value": "DDoS bandwidth exhaustion"
-        },
-        {
           "label": "Password hashing",
           "value": "Password hashing"
+        },
+        {
+          "label": "Conflicts of interest based on a subject\u2019s previous access",
+          "value": "Conflicts of interest based on a subject\u2019s previous access"
         }
       ],
-      "correctAnswer": "Conflicts of interest based on a subject’s previous access",
+      "correctAnswer": "Conflicts of interest based on a subject\u2019s previous access",
       "explanation": "Brewer-Nash prevents conflict-of-interest access, using dynamic controls based on prior actions. Source: Deck 07, slide 41."
     },
     {
@@ -1400,16 +1400,16 @@
           "value": "Context such as endpoint geolocation, time window, and endpoint health"
         },
         {
+          "label": "Only a user\u2019s password length",
+          "value": "Only a user\u2019s password length"
+        },
+        {
           "label": "Only a fixed owner-selected ACL",
           "value": "Only a fixed owner-selected ACL"
         },
         {
           "label": "Only a public-key certificate",
           "value": "Only a public-key certificate"
-        },
-        {
-          "label": "Only a user’s password length",
-          "value": "Only a user’s password length"
         }
       ],
       "correctAnswer": "Context such as endpoint geolocation, time window, and endpoint health",
@@ -1421,16 +1421,16 @@
       "type": "multiple-choice",
       "choices": [
         {
-          "label": "Identity management handles accounts, lifecycle, provisioning, roles, and password policy; governance handles access requests/reviews, entitlement creep, SoD, role optimization, and risk analytics",
-          "value": "Identity management handles accounts, lifecycle, provisioning, roles, and password policy; governance handles access requests/reviews, entitlement creep, SoD, role optimization, and risk analytics"
-        },
-        {
           "label": "They are exactly the same function",
           "value": "They are exactly the same function"
         },
         {
           "label": "Governance only creates passwords; management only audits access",
           "value": "Governance only creates passwords; management only audits access"
+        },
+        {
+          "label": "Identity management handles accounts, lifecycle, provisioning, roles, and password policy; governance handles access requests/reviews, entitlement creep, SoD, role optimization, and risk analytics",
+          "value": "Identity management handles accounts, lifecycle, provisioning, roles, and password policy; governance handles access requests/reviews, entitlement creep, SoD, role optimization, and risk analytics"
         },
         {
           "label": "Management is physical access only; governance is encryption only",
@@ -1442,24 +1442,24 @@
     },
     {
       "id": 61,
-      "prompt": "How do PAM solutions reduce the privileged-identity management problem from P × T toward P + T?",
+      "prompt": "How do PAM solutions reduce the privileged-identity management problem from P \u00d7 T toward P + T?",
       "type": "multiple-choice",
       "choices": [
         {
-          "label": "Use a hardened credential vault with checkout/in/rotation and hardened logging",
-          "value": "Use a hardened credential vault with checkout/in/rotation and hardened logging"
-        },
-        {
           "label": "Give every privileged user a shared permanent password",
           "value": "Give every privileged user a shared permanent password"
+        },
+        {
+          "label": "Store credentials in scripts and stash files",
+          "value": "Store credentials in scripts and stash files"
         },
         {
           "label": "Eliminate authentication for administrators",
           "value": "Eliminate authentication for administrators"
         },
         {
-          "label": "Store credentials in scripts and stash files",
-          "value": "Store credentials in scripts and stash files"
+          "label": "Use a hardened credential vault with checkout/in/rotation and hardened logging",
+          "value": "Use a hardened credential vault with checkout/in/rotation and hardened logging"
         }
       ],
       "correctAnswer": "Use a hardened credential vault with checkout/in/rotation and hardened logging",
@@ -1478,20 +1478,20 @@
       "type": "multiple-choice",
       "choices": [
         {
-          "label": "Data that cannot be found cannot be protected",
-          "value": "Data that cannot be found cannot be protected"
-        },
-        {
-          "label": "Discovery automatically encrypts data",
-          "value": "Discovery automatically encrypts data"
-        },
-        {
           "label": "Discovery eliminates classification",
           "value": "Discovery eliminates classification"
         },
         {
           "label": "Discovery replaces backups",
           "value": "Discovery replaces backups"
+        },
+        {
+          "label": "Discovery automatically encrypts data",
+          "value": "Discovery automatically encrypts data"
+        },
+        {
+          "label": "Data that cannot be found cannot be protected",
+          "value": "Data that cannot be found cannot be protected"
         }
       ],
       "correctAnswer": "Data that cannot be found cannot be protected",
@@ -1507,12 +1507,12 @@
           "value": "You can have confidentiality without privacy, but not privacy without confidentiality"
         },
         {
-          "label": "Privacy and confidentiality are identical",
-          "value": "Privacy and confidentiality are identical"
-        },
-        {
           "label": "Privacy requires no security controls",
           "value": "Privacy requires no security controls"
+        },
+        {
+          "label": "Privacy and confidentiality are identical",
+          "value": "Privacy and confidentiality are identical"
         },
         {
           "label": "Confidentiality is possible only for public data",
@@ -1528,16 +1528,16 @@
       "type": "multiple-choice",
       "choices": [
         {
+          "label": "A public file share",
+          "value": "A public file share"
+        },
+        {
           "label": "Robust, scalable cryptographic key management",
           "value": "Robust, scalable cryptographic key management"
         },
         {
           "label": "A shorter password policy",
           "value": "A shorter password policy"
-        },
-        {
-          "label": "A public file share",
-          "value": "A public file share"
         },
         {
           "label": "A slower network link",
@@ -1578,8 +1578,8 @@
       "type": "multi-select",
       "choices": [
         {
-          "label": "Data discovery/classification",
-          "value": "discovery"
+          "label": "Secure logs difficult for DBAs to alter",
+          "value": "securelog"
         },
         {
           "label": "Static or dynamic masking/tokenization",
@@ -1590,8 +1590,8 @@
           "value": "sqli"
         },
         {
-          "label": "Secure logs difficult for DBAs to alter",
-          "value": "securelog"
+          "label": "Data discovery/classification",
+          "value": "discovery"
         }
       ],
       "correctAnswer": "discovery,masking,securelog,sqli",
@@ -1603,20 +1603,20 @@
       "type": "multiple-choice",
       "choices": [
         {
-          "label": "In a separate vault",
-          "value": "In a separate vault"
+          "label": "In the customer\u2019s browser history",
+          "value": "In the customer\u2019s browser history"
         },
         {
-          "label": "In the customer’s browser history",
-          "value": "In the customer’s browser history"
-        },
-        {
-          "label": "In the merchant’s public source code",
-          "value": "In the merchant’s public source code"
+          "label": "In the merchant\u2019s public source code",
+          "value": "In the merchant\u2019s public source code"
         },
         {
           "label": "It is not stored anywhere",
           "value": "It is not stored anywhere"
+        },
+        {
+          "label": "In a separate vault",
+          "value": "In a separate vault"
         }
       ],
       "correctAnswer": "In a separate vault",
@@ -1628,6 +1628,10 @@
       "type": "multiple-choice",
       "choices": [
         {
+          "label": "Only password resets",
+          "value": "Only password resets"
+        },
+        {
           "label": "Exfiltration, modification, and/or destruction of important data",
           "value": "Exfiltration, modification, and/or destruction of important data"
         },
@@ -1638,10 +1642,6 @@
         {
           "label": "Only operating-system patching",
           "value": "Only operating-system patching"
-        },
-        {
-          "label": "Only password resets",
-          "value": "Only password resets"
         }
       ],
       "correctAnswer": "Exfiltration, modification, and/or destruction of important data",
@@ -1653,12 +1653,12 @@
       "type": "multiple-choice",
       "choices": [
         {
-          "label": "Backups cannot support recovery if restoration fails when needed",
-          "value": "Backups cannot support recovery if restoration fails when needed"
-        },
-        {
           "label": "Testing automatically creates a hot standby",
           "value": "Testing automatically creates a hot standby"
+        },
+        {
+          "label": "Backups cannot support recovery if restoration fails when needed",
+          "value": "Backups cannot support recovery if restoration fails when needed"
         },
         {
           "label": "Backups only protect confidentiality",
@@ -1678,20 +1678,20 @@
       "type": "multiple-choice",
       "choices": [
         {
-          "label": "CLEAR < PURGE < DESTROY",
-          "value": "CLEAR < PURGE < DESTROY"
-        },
-        {
-          "label": "DESTROY < CLEAR < PURGE",
-          "value": "DESTROY < CLEAR < PURGE"
-        },
-        {
           "label": "PURGE < CLEAR < DESTROY",
           "value": "PURGE < CLEAR < DESTROY"
         },
         {
           "label": "CLEAR < DESTROY < PURGE",
           "value": "CLEAR < DESTROY < PURGE"
+        },
+        {
+          "label": "CLEAR < PURGE < DESTROY",
+          "value": "CLEAR < PURGE < DESTROY"
+        },
+        {
+          "label": "DESTROY < CLEAR < PURGE",
+          "value": "DESTROY < CLEAR < PURGE"
         }
       ],
       "correctAnswer": "CLEAR < PURGE < DESTROY",
@@ -1703,12 +1703,12 @@
       "type": "multiple-choice",
       "choices": [
         {
-          "label": "Control format/name/location and sandbox or quarantine files for malicious-content scanning",
-          "value": "Control format/name/location and sandbox or quarantine files for malicious-content scanning"
-        },
-        {
           "label": "Execute them to check whether they work",
           "value": "Execute them to check whether they work"
+        },
+        {
+          "label": "Control format/name/location and sandbox or quarantine files for malicious-content scanning",
+          "value": "Control format/name/location and sandbox or quarantine files for malicious-content scanning"
         },
         {
           "label": "Trust any file extension",
@@ -1728,20 +1728,20 @@
       "type": "multi-select",
       "choices": [
         {
-          "label": "Collection limitation",
-          "value": "collection"
+          "label": "Use limitation",
+          "value": "use"
         },
         {
-          "label": "Data quality",
-          "value": "quality"
+          "label": "Collection limitation",
+          "value": "collection"
         },
         {
           "label": "Purpose specification",
           "value": "purpose"
         },
         {
-          "label": "Use limitation",
-          "value": "use"
+          "label": "Data quality",
+          "value": "quality"
         }
       ],
       "correctAnswer": "collection,purpose,quality,use",
@@ -1753,24 +1753,24 @@
       "type": "multiple-choice",
       "choices": [
         {
-          "label": "The data controller",
-          "value": "The data controller"
-        },
-        {
-          "label": "The data processor only",
-          "value": "The data processor only"
-        },
-        {
           "label": "The data subject",
           "value": "The data subject"
         },
         {
           "label": "The certificate authority",
           "value": "The certificate authority"
+        },
+        {
+          "label": "The data controller",
+          "value": "The data controller"
+        },
+        {
+          "label": "The data processor only",
+          "value": "The data processor only"
         }
       ],
       "correctAnswer": "The data controller",
-      "explanation": "The controller decides why and how processing occurs; a processor handles data on the controller’s behalf. Source: Deck 11, slide 39."
+      "explanation": "The controller decides why and how processing occurs; a processor handles data on the controller\u2019s behalf. Source: Deck 11, slide 39."
     },
     {
       "id": 75,
@@ -1778,20 +1778,20 @@
       "type": "multiple-choice",
       "choices": [
         {
-          "label": "Availability",
-          "value": "Availability"
-        },
-        {
           "label": "Confidentiality",
           "value": "Confidentiality"
         },
         {
-          "label": "Non-repudiation",
-          "value": "Non-repudiation"
+          "label": "Availability",
+          "value": "Availability"
         },
         {
           "label": "Identity proofing",
           "value": "Identity proofing"
+        },
+        {
+          "label": "Non-repudiation",
+          "value": "Non-repudiation"
         }
       ],
       "correctAnswer": "Availability",
@@ -1803,20 +1803,20 @@
       "type": "multiple-choice",
       "choices": [
         {
-          "label": "It uses many networked devices in a coordinated attack",
-          "value": "It uses many networked devices in a coordinated attack"
-        },
-        {
           "label": "It can only target DNS",
           "value": "It can only target DNS"
         },
         {
-          "label": "It always uses a single endpoint",
-          "value": "It always uses a single endpoint"
-        },
-        {
           "label": "It encrypts data at rest",
           "value": "It encrypts data at rest"
+        },
+        {
+          "label": "It uses many networked devices in a coordinated attack",
+          "value": "It uses many networked devices in a coordinated attack"
+        },
+        {
+          "label": "It always uses a single endpoint",
+          "value": "It always uses a single endpoint"
         }
       ],
       "correctAnswer": "It uses many networked devices in a coordinated attack",
@@ -1828,20 +1828,20 @@
       "type": "multi-select",
       "choices": [
         {
-          "label": "Scan and patch endpoints/infrastructure",
-          "value": "patch"
+          "label": "Require strong authentication and PAM for remote administrators",
+          "value": "pam"
         },
         {
           "label": "Disable unused services",
           "value": "asr"
         },
         {
-          "label": "Rate-limit or throttle requests",
-          "value": "ratelimit"
+          "label": "Scan and patch endpoints/infrastructure",
+          "value": "patch"
         },
         {
-          "label": "Require strong authentication and PAM for remote administrators",
-          "value": "pam"
+          "label": "Rate-limit or throttle requests",
+          "value": "ratelimit"
         }
       ],
       "correctAnswer": "asr,pam,patch,ratelimit,",
@@ -1882,16 +1882,16 @@
           "value": "Reduce DNS eavesdropping and manipulation by using HTTPS or TLS for remote resolution"
         },
         {
-          "label": "Replace all DNS names with IP addresses",
-          "value": "Replace all DNS names with IP addresses"
-        },
-        {
           "label": "Digitally sign zone data",
           "value": "Digitally sign zone data"
         },
         {
           "label": "Map private addresses to public addresses",
           "value": "Map private addresses to public addresses"
+        },
+        {
+          "label": "Replace all DNS names with IP addresses",
+          "value": "Replace all DNS names with IP addresses"
         }
       ],
       "correctAnswer": "Reduce DNS eavesdropping and manipulation by using HTTPS or TLS for remote resolution",
@@ -1899,17 +1899,9 @@
     },
     {
       "id": 80,
-      "prompt": "What is NAT’s original purpose?",
+      "prompt": "What is NAT\u2019s original purpose?",
       "type": "multiple-choice",
       "choices": [
-        {
-          "label": "Conserving limited IPv4 addresses",
-          "value": "Conserving limited IPv4 addresses"
-        },
-        {
-          "label": "Providing complete network security",
-          "value": "Providing complete network security"
-        },
         {
           "label": "Signing DNS records",
           "value": "Signing DNS records"
@@ -1917,6 +1909,14 @@
         {
           "label": "Detecting malware",
           "value": "Detecting malware"
+        },
+        {
+          "label": "Conserving limited IPv4 addresses",
+          "value": "Conserving limited IPv4 addresses"
+        },
+        {
+          "label": "Providing complete network security",
+          "value": "Providing complete network security"
         }
       ],
       "correctAnswer": "Conserving limited IPv4 addresses",
@@ -1928,20 +1928,20 @@
       "type": "multiple-choice",
       "choices": [
         {
-          "label": "It operates at the Network/Internet layer",
-          "value": "It operates at the Network/Internet layer"
-        },
-        {
           "label": "It operates only in application code",
           "value": "It operates only in application code"
+        },
+        {
+          "label": "It uses no security association",
+          "value": "It uses no security association"
         },
         {
           "label": "It operates only on physical media",
           "value": "It operates only on physical media"
         },
         {
-          "label": "It uses no security association",
-          "value": "It uses no security association"
+          "label": "It operates at the Network/Internet layer",
+          "value": "It operates at the Network/Internet layer"
         }
       ],
       "correctAnswer": "It operates at the Network/Internet layer",
@@ -1953,20 +1953,20 @@
       "type": "multiple-choice",
       "choices": [
         {
-          "label": "Evaluates endpoint security state and can block, quarantine, or reduce access until compliant",
-          "value": "Evaluates endpoint security state and can block, quarantine, or reduce access until compliant"
-        },
-        {
-          "label": "Assigns every device administrator rights",
-          "value": "Assigns every device administrator rights"
+          "label": "Eliminates the need for a guest network",
+          "value": "Eliminates the need for a guest network"
         },
         {
           "label": "Encrypts every database backup",
           "value": "Encrypts every database backup"
         },
         {
-          "label": "Eliminates the need for a guest network",
-          "value": "Eliminates the need for a guest network"
+          "label": "Assigns every device administrator rights",
+          "value": "Assigns every device administrator rights"
+        },
+        {
+          "label": "Evaluates endpoint security state and can block, quarantine, or reduce access until compliant",
+          "value": "Evaluates endpoint security state and can block, quarantine, or reduce access until compliant"
         }
       ],
       "correctAnswer": "Evaluates endpoint security state and can block, quarantine, or reduce access until compliant",
@@ -1978,20 +1978,20 @@
       "type": "multiple-choice",
       "choices": [
         {
-          "label": "They usually cannot inspect encrypted traffic and can be overwhelmed",
-          "value": "They usually cannot inspect encrypted traffic and can be overwhelmed"
-        },
-        {
           "label": "They cannot analyze any logs",
           "value": "They cannot analyze any logs"
         },
         {
-          "label": "They automatically patch every endpoint",
-          "value": "They automatically patch every endpoint"
+          "label": "They usually cannot inspect encrypted traffic and can be overwhelmed",
+          "value": "They usually cannot inspect encrypted traffic and can be overwhelmed"
         },
         {
           "label": "They cannot monitor network activity",
           "value": "They cannot monitor network activity"
+        },
+        {
+          "label": "They automatically patch every endpoint",
+          "value": "They automatically patch every endpoint"
         }
       ],
       "correctAnswer": "They usually cannot inspect encrypted traffic and can be overwhelmed",
@@ -2003,20 +2003,20 @@
       "type": "multiple-choice",
       "choices": [
         {
-          "label": "An IPS can attempt to prevent a detected threat from succeeding",
-          "value": "An IPS can attempt to prevent a detected threat from succeeding"
+          "label": "An IPS cannot run in learning mode",
+          "value": "An IPS cannot run in learning mode"
         },
         {
           "label": "An IPS never sees network traffic",
           "value": "An IPS never sees network traffic"
         },
         {
-          "label": "An IPS cannot run in learning mode",
-          "value": "An IPS cannot run in learning mode"
-        },
-        {
           "label": "An IPS only writes audit reports",
           "value": "An IPS only writes audit reports"
+        },
+        {
+          "label": "An IPS can attempt to prevent a detected threat from succeeding",
+          "value": "An IPS can attempt to prevent a detected threat from succeeding"
         }
       ],
       "correctAnswer": "An IPS can attempt to prevent a detected threat from succeeding",
@@ -2028,20 +2028,20 @@
       "type": "multiple-choice",
       "choices": [
         {
-          "label": "Open ports on an endpoint or network for inventory/mitigation or tailored attacks",
-          "value": "Open ports on an endpoint or network for inventory/mitigation or tailored attacks"
-        },
-        {
-          "label": "Only encrypted DNS records",
-          "value": "Only encrypted DNS records"
-        },
-        {
           "label": "Biometric templates",
           "value": "Biometric templates"
         },
         {
+          "label": "Open ports on an endpoint or network for inventory/mitigation or tailored attacks",
+          "value": "Open ports on an endpoint or network for inventory/mitigation or tailored attacks"
+        },
+        {
           "label": "Database token vaults",
           "value": "Database token vaults"
+        },
+        {
+          "label": "Only encrypted DNS records",
+          "value": "Only encrypted DNS records"
         }
       ],
       "correctAnswer": "Open ports on an endpoint or network for inventory/mitigation or tailored attacks",
@@ -2053,10 +2053,6 @@
       "type": "multi-select",
       "choices": [
         {
-          "label": "Asset discovery and inventory",
-          "value": "inventory"
-        },
-        {
           "label": "Patch and configuration management",
           "value": "patching"
         },
@@ -2065,12 +2061,1566 @@
           "value": "policy"
         },
         {
+          "label": "Asset discovery and inventory",
+          "value": "inventory"
+        },
+        {
           "label": "Integration with the SOC",
           "value": "soc"
         }
       ],
       "correctAnswer": "inventory,patching,policy,soc",
       "explanation": "Endpoint security includes discovery/inventory, policy, patch/configuration and device management, advanced protection, IoT handling, and SOC integration. Source: Deck 12, slide 40."
+    },
+
+    {
+      "id": 87,
+      "prompt": "In the Android architecture described in the slides, what is the operating-system foundation?",
+      "type": "multiple-choice",
+      "choices": [
+        {
+          "label": "Linux kernel",
+          "value": "Linux kernel"
+        },
+        {
+          "label": "Windows NT kernel",
+          "value": "Windows NT kernel"
+        },
+        {
+          "label": "Java virtual machine kernel",
+          "value": "Java virtual machine kernel"
+        },
+        {
+          "label": "BSD kernel",
+          "value": "BSD kernel"
+        }
+      ],
+      "correctAnswer": "Linux kernel",
+      "explanation": "Source: 08_Android_Introduction_1.pdf, slide 2."
+    },
+    {
+      "id": 88,
+      "prompt": "How does Android isolate application execution according to the slides?",
+      "type": "multiple-choice",
+      "choices": [
+        {
+          "label": "Each app runs as a Linux process with a unique ID and a separate Android runtime instance",
+          "value": "Each app runs as a Linux process with a unique ID and a separate Android runtime instance"
+        },
+        {
+          "label": "All apps run inside one shared Linux process",
+          "value": "All apps run inside one shared Linux process"
+        },
+        {
+          "label": "Each screen runs as a separate operating-system kernel",
+          "value": "Each screen runs as a separate operating-system kernel"
+        },
+        {
+          "label": "Apps execute only as browser tabs",
+          "value": "Apps execute only as browser tabs"
+        }
+      ],
+      "correctAnswer": "Each app runs as a Linux process with a unique ID and a separate Android runtime instance",
+      "explanation": "Source: 08_Android_Introduction_1.pdf, slide 2."
+    },
+    {
+      "id": 89,
+      "prompt": "Which Android component provides the user interface for a single viewable screen?",
+      "type": "multiple-choice",
+      "choices": [
+        {
+          "label": "Activity",
+          "value": "Activity"
+        },
+        {
+          "label": "Service",
+          "value": "Service"
+        },
+        {
+          "label": "Content Provider",
+          "value": "Content Provider"
+        },
+        {
+          "label": "Broadcast Receiver",
+          "value": "Broadcast Receiver"
+        }
+      ],
+      "correctAnswer": "Activity",
+      "explanation": "Source: 08_Android_Introduction_1.pdf, slides 3–5."
+    },
+    {
+      "id": 90,
+      "prompt": "An email app has separate screens for listing messages, composing a message, and reading a message. What Android component represents each screen?",
+      "type": "multiple-choice",
+      "choices": [
+        {
+          "label": "Activity",
+          "value": "Activity"
+        },
+        {
+          "label": "Service",
+          "value": "Service"
+        },
+        {
+          "label": "Content Provider",
+          "value": "Content Provider"
+        },
+        {
+          "label": "Broadcast Receiver",
+          "value": "Broadcast Receiver"
+        }
+      ],
+      "correctAnswer": "Activity",
+      "explanation": "Source: 08_Android_Introduction_1.pdf, slides 4–6."
+    },
+    {
+      "id": 91,
+      "prompt": "Which Android component performs long-running background work without providing a user interface?",
+      "type": "multiple-choice",
+      "choices": [
+        {
+          "label": "Service",
+          "value": "Service"
+        },
+        {
+          "label": "Activity",
+          "value": "Activity"
+        },
+        {
+          "label": "Content Provider",
+          "value": "Content Provider"
+        },
+        {
+          "label": "Broadcast Receiver",
+          "value": "Broadcast Receiver"
+        }
+      ],
+      "correctAnswer": "Service",
+      "explanation": "Source: 08_Android_Introduction_1.pdf, slides 8–9."
+    },
+    {
+      "id": 92,
+      "prompt": "Which Android component manages access to data and allows other apps to query or modify it?",
+      "type": "multiple-choice",
+      "choices": [
+        {
+          "label": "Content Provider",
+          "value": "Content Provider"
+        },
+        {
+          "label": "Activity",
+          "value": "Activity"
+        },
+        {
+          "label": "Service",
+          "value": "Service"
+        },
+        {
+          "label": "Broadcast Receiver",
+          "value": "Broadcast Receiver"
+        }
+      ],
+      "correctAnswer": "Content Provider",
+      "explanation": "Source: 08_Android_Introduction_1.pdf, slide 10."
+    },
+    {
+      "id": 93,
+      "prompt": "A device broadcasts a low-battery message. Which Android component can receive the broadcast and pass it to another component to handle?",
+      "type": "multiple-choice",
+      "choices": [
+        {
+          "label": "Broadcast Receiver",
+          "value": "Broadcast Receiver"
+        },
+        {
+          "label": "Content Provider",
+          "value": "Content Provider"
+        },
+        {
+          "label": "Activity",
+          "value": "Activity"
+        },
+        {
+          "label": "Service",
+          "value": "Service"
+        }
+      ],
+      "correctAnswer": "Broadcast Receiver",
+      "explanation": "Source: 08_Android_Introduction_1.pdf, slides 11–12."
+    },
+    {
+      "id": 94,
+      "prompt": "What is the Android event-message mechanism used for communication between components?",
+      "type": "multiple-choice",
+      "choices": [
+        {
+          "label": "Intent",
+          "value": "Intent"
+        },
+        {
+          "label": "ContentResolver",
+          "value": "ContentResolver"
+        },
+        {
+          "label": "AIDL Stub",
+          "value": "AIDL Stub"
+        },
+        {
+          "label": "Manifest permission",
+          "value": "Manifest permission"
+        }
+      ],
+      "correctAnswer": "Intent",
+      "explanation": "Source: 08_Android_Introduction_1.pdf, slides 13–14."
+    },
+    {
+      "id": 95,
+      "prompt": "What distinguishes an explicit Intent?",
+      "type": "multiple-choice",
+      "choices": [
+        {
+          "label": "The sender specifies the destination component",
+          "value": "The sender specifies the destination component"
+        },
+        {
+          "label": "The system chooses a component based only on matching actions",
+          "value": "The system chooses a component based only on matching actions"
+        },
+        {
+          "label": "It is always sent to every app",
+          "value": "It is always sent to every app"
+        },
+        {
+          "label": "It can only carry database records",
+          "value": "It can only carry database records"
+        }
+      ],
+      "correctAnswer": "The sender specifies the destination component",
+      "explanation": "Source: 08_Android_Introduction_1.pdf, slide 15; 09_Android_Introduction_2.pdf, slides 9 and 25."
+    },
+    {
+      "id": 96,
+      "prompt": "What distinguishes an implicit Intent?",
+      "type": "multiple-choice",
+      "choices": [
+        {
+          "label": "It does not name a destination; Android resolves a component using the Intent information and filters",
+          "value": "It does not name a destination; Android resolves a component using the Intent information and filters"
+        },
+        {
+          "label": "It names exactly one destination component",
+          "value": "It names exactly one destination component"
+        },
+        {
+          "label": "It is a message that cannot leave its process",
+          "value": "It is a message that cannot leave its process"
+        },
+        {
+          "label": "It is used only for database queries",
+          "value": "It is used only for database queries"
+        }
+      ],
+      "correctAnswer": "It does not name a destination; Android resolves a component using the Intent information and filters",
+      "explanation": "Source: 08_Android_Introduction_1.pdf, slides 16–18; 09_Android_Introduction_2.pdf, slides 10–12 and 26."
+    },
+    {
+      "id": 97,
+      "prompt": "If multiple components can handle an implicit Intent, what may Android do?",
+      "type": "multiple-choice",
+      "choices": [
+        {
+          "label": "Prompt the user to choose a receiving component",
+          "value": "Prompt the user to choose a receiving component"
+        },
+        {
+          "label": "Always select the component installed most recently",
+          "value": "Always select the component installed most recently"
+        },
+        {
+          "label": "Send the Intent to every component without prompting",
+          "value": "Send the Intent to every component without prompting"
+        },
+        {
+          "label": "Reject the Intent",
+          "value": "Reject the Intent"
+        }
+      ],
+      "correctAnswer": "Prompt the user to choose a receiving component",
+      "explanation": "Source: 08_Android_Introduction_1.pdf, slides 17–18; 09_Android_Introduction_2.pdf, slides 11–12."
+    },
+    {
+      "id": 98,
+      "prompt": "Which information types can an Android Intent contain according to the slides?",
+      "type": "multi-select",
+      "choices": [
+        {
+          "label": "Action",
+          "value": "Action"
+        },
+        {
+          "label": "Recipient component",
+          "value": "Recipient component"
+        },
+        {
+          "label": "Data",
+          "value": "Data"
+        },
+        {
+          "label": "Category",
+          "value": "Category"
+        },
+        {
+          "label": "Extras",
+          "value": "Extras"
+        },
+        {
+          "label": "Linux process ID",
+          "value": "Linux process ID"
+        }
+      ],
+      "correctAnswer": "Action,Recipient component,Data,Category,Extras",
+      "explanation": "Source: 09_Android_Introduction_2.pdf, slide 13. The action is mandatory; the other listed Intent information fields are optional."
+    },
+    {
+      "id": 99,
+      "prompt": "Which Intent information field is mandatory?",
+      "type": "multiple-choice",
+      "choices": [
+        {
+          "label": "Action",
+          "value": "Action"
+        },
+        {
+          "label": "Recipient component",
+          "value": "Recipient component"
+        },
+        {
+          "label": "Data",
+          "value": "Data"
+        },
+        {
+          "label": "Extras",
+          "value": "Extras"
+        }
+      ],
+      "correctAnswer": "Action",
+      "explanation": "Source: 09_Android_Introduction_2.pdf, slide 13."
+    },
+    {
+      "id": 100,
+      "prompt": "What is the purpose of an Intent Filter?",
+      "type": "multiple-choice",
+      "choices": [
+        {
+          "label": "It describes the kinds of Intents a component can handle so Android can resolve a destination",
+          "value": "It describes the kinds of Intents a component can handle so Android can resolve a destination"
+        },
+        {
+          "label": "It stores an app's private database",
+          "value": "It stores an app's private database"
+        },
+        {
+          "label": "It encrypts all Intent payloads",
+          "value": "It encrypts all Intent payloads"
+        },
+        {
+          "label": "It defines the Linux process ID",
+          "value": "It defines the Linux process ID"
+        }
+      ],
+      "correctAnswer": "It describes the kinds of Intents a component can handle so Android can resolve a destination",
+      "explanation": "Source: 09_Android_Introduction_2.pdf, slide 14."
+    },
+    {
+      "id": 101,
+      "prompt": "Which Android connector style matches Intent action, data, and category metadata against Intent Filters?",
+      "type": "multiple-choice",
+      "choices": [
+        {
+          "label": "Implicit message-based",
+          "value": "Implicit message-based"
+        },
+        {
+          "label": "Explicit message-based",
+          "value": "Explicit message-based"
+        },
+        {
+          "label": "Data access",
+          "value": "Data access"
+        },
+        {
+          "label": "Remote procedure call",
+          "value": "Remote procedure call"
+        }
+      ],
+      "correctAnswer": "Implicit message-based",
+      "explanation": "Source: 09_Android_Introduction_2.pdf, slides 15–16."
+    },
+    {
+      "id": 102,
+      "prompt": "Which Android connector style directly names the target component in the Intent?",
+      "type": "multiple-choice",
+      "choices": [
+        {
+          "label": "Explicit message-based",
+          "value": "Explicit message-based"
+        },
+        {
+          "label": "Implicit message-based",
+          "value": "Implicit message-based"
+        },
+        {
+          "label": "Data access",
+          "value": "Data access"
+        },
+        {
+          "label": "Remote procedure call",
+          "value": "Remote procedure call"
+        }
+      ],
+      "correctAnswer": "Explicit message-based",
+      "explanation": "Source: 09_Android_Introduction_2.pdf, slides 15 and 25."
+    },
+    {
+      "id": 103,
+      "prompt": "Which Android connector style provides an interface for adding, removing, updating, and querying data in a Content Provider?",
+      "type": "multiple-choice",
+      "choices": [
+        {
+          "label": "Data access",
+          "value": "Data access"
+        },
+        {
+          "label": "Explicit message-based",
+          "value": "Explicit message-based"
+        },
+        {
+          "label": "Implicit message-based",
+          "value": "Implicit message-based"
+        },
+        {
+          "label": "Remote procedure call",
+          "value": "Remote procedure call"
+        }
+      ],
+      "correctAnswer": "Data access",
+      "explanation": "Source: 09_Android_Introduction_2.pdf, slides 15 and 28."
+    },
+    {
+      "id": 104,
+      "prompt": "Which Android connector style provides inter-process communication through method invocation using stubs?",
+      "type": "multiple-choice",
+      "choices": [
+        {
+          "label": "Remote procedure call",
+          "value": "Remote procedure call"
+        },
+        {
+          "label": "Data access",
+          "value": "Data access"
+        },
+        {
+          "label": "Explicit message-based",
+          "value": "Explicit message-based"
+        },
+        {
+          "label": "Implicit message-based",
+          "value": "Implicit message-based"
+        }
+      ],
+      "correctAnswer": "Remote procedure call",
+      "explanation": "Source: 09_Android_Introduction_2.pdf, slides 15 and 29."
+    },
+    {
+      "id": 105,
+      "prompt": "What does AIDL specify in Android?",
+      "type": "multiple-choice",
+      "choices": [
+        {
+          "label": "The interface of a Service that can be accessed through RPC",
+          "value": "The interface of a Service that can be accessed through RPC"
+        },
+        {
+          "label": "The visual layout of an Activity",
+          "value": "The visual layout of an Activity"
+        },
+        {
+          "label": "The permissions requested at installation",
+          "value": "The permissions requested at installation"
+        },
+        {
+          "label": "The data schema of every Content Provider",
+          "value": "The data schema of every Content Provider"
+        }
+      ],
+      "correctAnswer": "The interface of a Service that can be accessed through RPC",
+      "explanation": "Source: 09_Android_Introduction_2.pdf, slide 29."
+    },
+    {
+      "id": 106,
+      "prompt": "What is the role of the Android Manifest in the examples shown?",
+      "type": "multiple-choice",
+      "choices": [
+        {
+          "label": "It declares app components and permission information",
+          "value": "It declares app components and permission information"
+        },
+        {
+          "label": "It stores runtime database records",
+          "value": "It stores runtime database records"
+        },
+        {
+          "label": "It contains the source code for every Activity",
+          "value": "It contains the source code for every Activity"
+        },
+        {
+          "label": "It chooses which Linux kernel to boot",
+          "value": "It chooses which Linux kernel to boot"
+        }
+      ],
+      "correctAnswer": "It declares app components and permission information",
+      "explanation": "Source: 09_Android_Introduction_2.pdf, slides 17–21."
+    },
+    {
+      "id": 107,
+      "prompt": "What are required permissions in the Android Manifest?",
+      "type": "multiple-choice",
+      "choices": [
+        {
+          "label": "Permissions specifying resources the app needs to run properly",
+          "value": "Permissions specifying resources the app needs to run properly"
+        },
+        {
+          "label": "Permissions that every other app must have to call this app",
+          "value": "Permissions that every other app must have to call this app"
+        },
+        {
+          "label": "A list of all broadcast messages",
+          "value": "A list of all broadcast messages"
+        },
+        {
+          "label": "A list of all Intent actions",
+          "value": "A list of all Intent actions"
+        }
+      ],
+      "correctAnswer": "Permissions specifying resources the app needs to run properly",
+      "explanation": "Source: 09_Android_Introduction_2.pdf, slide 17."
+    },
+    {
+      "id": 108,
+      "prompt": "What are enforced permissions in the Android Manifest example?",
+      "type": "multiple-choice",
+      "choices": [
+        {
+          "label": "Permissions other apps must have to interact with a protected component",
+          "value": "Permissions other apps must have to interact with a protected component"
+        },
+        {
+          "label": "Permissions the app asks the user to grant for its own use",
+          "value": "Permissions the app asks the user to grant for its own use"
+        },
+        {
+          "label": "Permissions required only to launch Android Studio",
+          "value": "Permissions required only to launch Android Studio"
+        },
+        {
+          "label": "Permissions used to select an Intent Filter",
+          "value": "Permissions used to select an Intent Filter"
+        }
+      ],
+      "correctAnswer": "Permissions other apps must have to interact with a protected component",
+      "explanation": "Source: 09_Android_Introduction_2.pdf, slide 21."
+    },
+    {
+      "id": 109,
+      "prompt": "According to the Android permission model slide, which distinction is shown for Android versions?",
+      "type": "multiple-choice",
+      "choices": [
+        {
+          "label": "Static install-time permissions versus dynamic run-time permissions",
+          "value": "Static install-time permissions versus dynamic run-time permissions"
+        },
+        {
+          "label": "Public permissions versus private permissions",
+          "value": "Public permissions versus private permissions"
+        },
+        {
+          "label": "Activity permissions versus Service permissions",
+          "value": "Activity permissions versus Service permissions"
+        },
+        {
+          "label": "Encrypted permissions versus plaintext permissions",
+          "value": "Encrypted permissions versus plaintext permissions"
+        }
+      ],
+      "correctAnswer": "Static install-time permissions versus dynamic run-time permissions",
+      "explanation": "Source: 09_Android_Introduction_2.pdf, slides 22–23."
+    },
+    {
+      "id": 110,
+      "prompt": "What is publish-subscribe style communication in the Android slides associated with?",
+      "type": "multiple-choice",
+      "choices": [
+        {
+          "label": "Broadcast receivers dispatching messages to multiple receiving components and receiving Intents",
+          "value": "Broadcast receivers dispatching messages to multiple receiving components and receiving Intents"
+        },
+        {
+          "label": "A single Activity directly calling another Activity by class name",
+          "value": "A single Activity directly calling another Activity by class name"
+        },
+        {
+          "label": "A Content Provider storing data for one component only",
+          "value": "A Content Provider storing data for one component only"
+        },
+        {
+          "label": "AIDL generating user-interface layouts",
+          "value": "AIDL generating user-interface layouts"
+        }
+      ],
+      "correctAnswer": "Broadcast receivers dispatching messages to multiple receiving components and receiving Intents",
+      "explanation": "Source: 09_Android_Introduction_2.pdf, slide 27."
+    },
+    {
+      "id": 111,
+      "prompt": "Why does the secure software engineering deck recommend validating input?",
+      "type": "multiple-choice",
+      "choices": [
+        {
+          "label": "To verify that input is expected and safe to use before processing it",
+          "value": "To verify that input is expected and safe to use before processing it"
+        },
+        {
+          "label": "To ensure every input is executable",
+          "value": "To ensure every input is executable"
+        },
+        {
+          "label": "To replace authentication with input filtering",
+          "value": "To replace authentication with input filtering"
+        },
+        {
+          "label": "To make all input values unique",
+          "value": "To make all input values unique"
+        }
+      ],
+      "correctAnswer": "To verify that input is expected and safe to use before processing it",
+      "explanation": "Source: 18_Secure_Software_Engineering.pdf, slide 16."
+    },
+    {
+      "id": 112,
+      "prompt": "What is output encoding intended to do?",
+      "type": "multiple-choice",
+      "choices": [
+        {
+          "label": "Make output safe for its intended target or recipient by changing potentially problematic characters into safe representations",
+          "value": "Make output safe for its intended target or recipient by changing potentially problematic characters into safe representations"
+        },
+        {
+          "label": "Encrypt every output with a public key",
+          "value": "Encrypt every output with a public key"
+        },
+        {
+          "label": "Remove all output from the application",
+          "value": "Remove all output from the application"
+        },
+        {
+          "label": "Convert all output to a database query",
+          "value": "Convert all output to a database query"
+        }
+      ],
+      "correctAnswer": "Make output safe for its intended target or recipient by changing potentially problematic characters into safe representations",
+      "explanation": "Source: 18_Secure_Software_Engineering.pdf, slide 20."
+    },
+    {
+      "id": 113,
+      "prompt": "How do parameterized SQL queries help prevent SQL injection?",
+      "type": "multiple-choice",
+      "choices": [
+        {
+          "label": "They use placeholders for parameters and supply parameter values separately at execution time",
+          "value": "They use placeholders for parameters and supply parameter values separately at execution time"
+        },
+        {
+          "label": "They concatenate user input directly into SQL text",
+          "value": "They concatenate user input directly into SQL text"
+        },
+        {
+          "label": "They disable database permissions",
+          "value": "They disable database permissions"
+        },
+        {
+          "label": "They encrypt the database connection string",
+          "value": "They encrypt the database connection string"
+        }
+      ],
+      "correctAnswer": "They use placeholders for parameters and supply parameter values separately at execution time",
+      "explanation": "Source: 18_Secure_Software_Engineering.pdf, slide 21."
+    },
+    {
+      "id": 114,
+      "prompt": "Why does the slide caution that using an ORM does not automatically guarantee SQL injection mitigation?",
+      "type": "multiple-choice",
+      "choices": [
+        {
+          "label": "An ORM is not a guarantee that unsafe query construction cannot occur",
+          "value": "An ORM is not a guarantee that unsafe query construction cannot occur"
+        },
+        {
+          "label": "ORMs cannot connect to databases",
+          "value": "ORMs cannot connect to databases"
+        },
+        {
+          "label": "ORMs always execute user input as operating-system commands",
+          "value": "ORMs always execute user input as operating-system commands"
+        },
+        {
+          "label": "ORMs disable parameterized queries",
+          "value": "ORMs disable parameterized queries"
+        }
+      ],
+      "correctAnswer": "An ORM is not a guarantee that unsafe query construction cannot occur",
+      "explanation": "Source: 18_Secure_Software_Engineering.pdf, slide 22."
+    },
+    {
+      "id": 115,
+      "prompt": "What is a key recommendation for handling software failures securely?",
+      "type": "multiple-choice",
+      "choices": [
+        {
+          "label": "Anticipate failures and plan responses that preserve or restore a secure state",
+          "value": "Anticipate failures and plan responses that preserve or restore a secure state"
+        },
+        {
+          "label": "Ignore errors so the normal path continues",
+          "value": "Ignore errors so the normal path continues"
+        },
+        {
+          "label": "Expose debugging details to every user",
+          "value": "Expose debugging details to every user"
+        },
+        {
+          "label": "Disable all recovery mechanisms",
+          "value": "Disable all recovery mechanisms"
+        }
+      ],
+      "correctAnswer": "Anticipate failures and plan responses that preserve or restore a secure state",
+      "explanation": "Source: 18_Secure_Software_Engineering.pdf, slide 24; see also 25_Security_Requirements_and_Secure_Design.pdf, slide 19."
+    },
+    {
+      "id": 116,
+      "prompt": "What is a replay attack mitigation listed in the secure software engineering slides?",
+      "type": "multiple-choice",
+      "choices": [
+        {
+          "label": "Use nonces timestamps or validity periods in transmitted data",
+          "value": "Use nonces timestamps or validity periods in transmitted data"
+        },
+        {
+          "label": "Reuse the same message indefinitely",
+          "value": "Reuse the same message indefinitely"
+        },
+        {
+          "label": "Disable transport security",
+          "value": "Disable transport security"
+        },
+        {
+          "label": "Allow every request without authorization",
+          "value": "Allow every request without authorization"
+        }
+      ],
+      "correctAnswer": "Use nonces timestamps or validity periods in transmitted data",
+      "explanation": "Source: 18_Secure_Software_Engineering.pdf, slide 35."
+    },
+    {
+      "id": 117,
+      "prompt": "What is the main idea of the STRIDE threat-modeling method?",
+      "type": "multiple-choice",
+      "choices": [
+        {
+          "label": "Use threat categories to identify security properties that may be violated",
+          "value": "Use threat categories to identify security properties that may be violated"
+        },
+        {
+          "label": "Rank cloud providers by cost",
+          "value": "Rank cloud providers by cost"
+        },
+        {
+          "label": "Measure application execution speed",
+          "value": "Measure application execution speed"
+        },
+        {
+          "label": "Classify software licenses",
+          "value": "Classify software licenses"
+        }
+      ],
+      "correctAnswer": "Use threat categories to identify security properties that may be violated",
+      "explanation": "Source: 22_Threat_Modeling.pdf, slides 22–23."
+    },
+    {
+      "id": 118,
+      "prompt": "Which threat-modeling method in the slides is specifically privacy-focused?",
+      "type": "multiple-choice",
+      "choices": [
+        {
+          "label": "LINDDUN",
+          "value": "LINDDUN"
+        },
+        {
+          "label": "STRIDE",
+          "value": "STRIDE"
+        },
+        {
+          "label": "PASTA",
+          "value": "PASTA"
+        },
+        {
+          "label": "OCTAVE",
+          "value": "OCTAVE"
+        }
+      ],
+      "correctAnswer": "LINDDUN",
+      "explanation": "Source: 22_Threat_Modeling.pdf, slides 24–25."
+    },
+    {
+      "id": 119,
+      "prompt": "What do Data Flow Diagrams contribute to threat modeling in the slides?",
+      "type": "multiple-choice",
+      "choices": [
+        {
+          "label": "They show data flows and system trust boundaries",
+          "value": "They show data flows and system trust boundaries"
+        },
+        {
+          "label": "They measure CPU utilization",
+          "value": "They measure CPU utilization"
+        },
+        {
+          "label": "They define database table indexes",
+          "value": "They define database table indexes"
+        },
+        {
+          "label": "They replace security requirements",
+          "value": "They replace security requirements"
+        }
+      ],
+      "correctAnswer": "They show data flows and system trust boundaries",
+      "explanation": "Source: 22_Threat_Modeling.pdf, slides 20–21."
+    },
+    {
+      "id": 120,
+      "prompt": "Which is the first of the four threat-modeling questions listed in the deck?",
+      "type": "multiple-choice",
+      "choices": [
+        {
+          "label": "What are we working on?",
+          "value": "What are we working on?"
+        },
+        {
+          "label": "Who will pay for the system?",
+          "value": "Who will pay for the system?"
+        },
+        {
+          "label": "Which programming language is fastest?",
+          "value": "Which programming language is fastest?"
+        },
+        {
+          "label": "How many users will log in?",
+          "value": "How many users will log in?"
+        }
+      ],
+      "correctAnswer": "What are we working on?",
+      "explanation": "Source: 22_Threat_Modeling.pdf, slide 10."
+    },
+    {
+      "id": 121,
+      "prompt": "What is a key reason threat modeling is described as cyclic?",
+      "type": "multiple-choice",
+      "choices": [
+        {
+          "label": "Systems and threats change over time, so the assessment must be revisited",
+          "value": "Systems and threats change over time, so the assessment must be revisited"
+        },
+        {
+          "label": "It must be performed only once before coding",
+          "value": "It must be performed only once before coding"
+        },
+        {
+          "label": "It replaces all testing",
+          "value": "It replaces all testing"
+        },
+        {
+          "label": "It is limited to the deployment phase",
+          "value": "It is limited to the deployment phase"
+        }
+      ],
+      "correctAnswer": "Systems and threats change over time, so the assessment must be revisited",
+      "explanation": "Source: 22_Threat_Modeling.pdf, slides 11–13."
+    },
+    {
+      "id": 122,
+      "prompt": "Which cloud service model gives consumers control over their software deployed on the provider's resources?",
+      "type": "multiple-choice",
+      "choices": [
+        {
+          "label": "Infrastructure as a Service (IaaS)",
+          "value": "Infrastructure as a Service (IaaS)"
+        },
+        {
+          "label": "Software as a Service (SaaS)",
+          "value": "Software as a Service (SaaS)"
+        },
+        {
+          "label": "Platform as a Service (PaaS)",
+          "value": "Platform as a Service (PaaS)"
+        },
+        {
+          "label": "Community as a Service",
+          "value": "Community as a Service"
+        }
+      ],
+      "correctAnswer": "Infrastructure as a Service (IaaS)",
+      "explanation": "Source: 29_High-Assurance_and_Cloud_Computing.pdf, slide 23."
+    },
+    {
+      "id": 123,
+      "prompt": "Which cloud service model is oriented toward software developers and provides operating systems middleware libraries and tools?",
+      "type": "multiple-choice",
+      "choices": [
+        {
+          "label": "Platform as a Service (PaaS)",
+          "value": "Platform as a Service (PaaS)"
+        },
+        {
+          "label": "Software as a Service (SaaS)",
+          "value": "Software as a Service (SaaS)"
+        },
+        {
+          "label": "Infrastructure as a Service (IaaS)",
+          "value": "Infrastructure as a Service (IaaS)"
+        },
+        {
+          "label": "Private Cloud as a Service",
+          "value": "Private Cloud as a Service"
+        }
+      ],
+      "correctAnswer": "Platform as a Service (PaaS)",
+      "explanation": "Source: 29_High-Assurance_and_Cloud_Computing.pdf, slide 23."
+    },
+    {
+      "id": 124,
+      "prompt": "Which cloud deployment model integrates two or more of private community or public cloud models?",
+      "type": "multiple-choice",
+      "choices": [
+        {
+          "label": "Hybrid cloud",
+          "value": "Hybrid cloud"
+        },
+        {
+          "label": "Public cloud",
+          "value": "Public cloud"
+        },
+        {
+          "label": "Private cloud",
+          "value": "Private cloud"
+        },
+        {
+          "label": "Community cloud",
+          "value": "Community cloud"
+        }
+      ],
+      "correctAnswer": "Hybrid cloud",
+      "explanation": "Source: 29_High-Assurance_and_Cloud_Computing.pdf, slide 22."
+    },
+    {
+      "id": 125,
+      "prompt": "Which is one of the five essential cloud characteristics listed in the NIST overview?",
+      "type": "multiple-choice",
+      "choices": [
+        {
+          "label": "Rapid elasticity",
+          "value": "Rapid elasticity"
+        },
+        {
+          "label": "Single-tenant hardware only",
+          "value": "Single-tenant hardware only"
+        },
+        {
+          "label": "No network access",
+          "value": "No network access"
+        },
+        {
+          "label": "Fixed resource allocation",
+          "value": "Fixed resource allocation"
+        }
+      ],
+      "correctAnswer": "Rapid elasticity",
+      "explanation": "Source: 29_High-Assurance_and_Cloud_Computing.pdf, slide 21."
+    },
+    {
+      "id": 126,
+      "prompt": "Which cloud stakeholder acts as an intermediary between cloud providers and consumers?",
+      "type": "multiple-choice",
+      "choices": [
+        {
+          "label": "Cloud broker",
+          "value": "Cloud broker"
+        },
+        {
+          "label": "Cloud carrier",
+          "value": "Cloud carrier"
+        },
+        {
+          "label": "Cloud auditor",
+          "value": "Cloud auditor"
+        },
+        {
+          "label": "Cloud consumer",
+          "value": "Cloud consumer"
+        }
+      ],
+      "correctAnswer": "Cloud broker",
+      "explanation": "Source: 29_High-Assurance_and_Cloud_Computing.pdf, slide 25."
+    },
+    {
+      "id": 127,
+      "prompt": "What is one security concern associated with multi-tenant cloud virtual machines in the slides?",
+      "type": "multiple-choice",
+      "choices": [
+        {
+          "label": "A hypervisor vulnerability may enable a VM escape",
+          "value": "A hypervisor vulnerability may enable a VM escape"
+        },
+        {
+          "label": "Each VM must have its own physical data center",
+          "value": "Each VM must have its own physical data center"
+        },
+        {
+          "label": "Virtual machines cannot share hardware",
+          "value": "Virtual machines cannot share hardware"
+        },
+        {
+          "label": "A VM cannot communicate over a network",
+          "value": "A VM cannot communicate over a network"
+        }
+      ],
+      "correctAnswer": "A hypervisor vulnerability may enable a VM escape",
+      "explanation": "Source: 29_High-Assurance_and_Cloud_Computing.pdf, slide 58."
+    },
+    {
+      "id": 128,
+      "prompt": "How does the native container model differ from the mini-VM container model?",
+      "type": "multiple-choice",
+      "choices": [
+        {
+          "label": "A native container includes only the minimum components for a single function and is immutable",
+          "value": "A native container includes only the minimum components for a single function and is immutable"
+        },
+        {
+          "label": "A native container runs a full user-mode OS and supports administrative logins",
+          "value": "A native container runs a full user-mode OS and supports administrative logins"
+        },
+        {
+          "label": "A native container always runs multiple functions",
+          "value": "A native container always runs multiple functions"
+        },
+        {
+          "label": "A native container requires a separate physical server",
+          "value": "A native container requires a separate physical server"
+        }
+      ],
+      "correctAnswer": "A native container includes only the minimum components for a single function and is immutable",
+      "explanation": "Source: 29_High-Assurance_and_Cloud_Computing.pdf, slide 60."
+    },
+    {
+      "id": 129,
+      "prompt": "Which is a responsibility commonly automated by container orchestration systems such as Kubernetes?",
+      "type": "multiple-choice",
+      "choices": [
+        {
+          "label": "Provisioning deployment scaling and monitoring container health",
+          "value": "Provisioning deployment scaling and monitoring container health"
+        },
+        {
+          "label": "Writing all application source code",
+          "value": "Writing all application source code"
+        },
+        {
+          "label": "Replacing all network security controls",
+          "value": "Replacing all network security controls"
+        },
+        {
+          "label": "Performing manual security audits only",
+          "value": "Performing manual security audits only"
+        }
+      ],
+      "correctAnswer": "Provisioning deployment scaling and monitoring container health",
+      "explanation": "Source: 29_High-Assurance_and_Cloud_Computing.pdf, slide 61."
+    },
+    {
+      "id": 130,
+      "prompt": "What is the central idea of complete mediation in secure design?",
+      "type": "multiple-choice",
+      "choices": [
+        {
+          "label": "Consistently check every access to a protected asset",
+          "value": "Consistently check every access to a protected asset"
+        },
+        {
+          "label": "Check only the first access made by a user",
+          "value": "Check only the first access made by a user"
+        },
+        {
+          "label": "Allow trusted users to bypass access checks",
+          "value": "Allow trusted users to bypass access checks"
+        },
+        {
+          "label": "Check access only when an error occurs",
+          "value": "Check access only when an error occurs"
+        }
+      ],
+      "correctAnswer": "Consistently check every access to a protected asset",
+      "explanation": "Source: 25_Security_Requirements_and_Secure_Design.pdf, slide 26."
+    },
+    {
+      "id": 131,
+      "prompt": "What does separation of privilege (segregation of duties) help prevent?",
+      "type": "multiple-choice",
+      "choices": [
+        {
+          "label": "Collusion by requiring more than one party for sensitive actions",
+          "value": "Collusion by requiring more than one party for sensitive actions"
+        },
+        {
+          "label": "All forms of software failure",
+          "value": "All forms of software failure"
+        },
+        {
+          "label": "Network congestion",
+          "value": "Network congestion"
+        },
+        {
+          "label": "The use of third-party libraries",
+          "value": "The use of third-party libraries"
+        }
+      ],
+      "correctAnswer": "Collusion by requiring more than one party for sensitive actions",
+      "explanation": "Source: 25_Security_Requirements_and_Secure_Design.pdf, slide 28."
+    },
+    {
+      "id": 132,
+      "prompt": "What is the purpose of least common mechanisms in secure design?",
+      "type": "multiple-choice",
+      "choices": [
+        {
+          "label": "Minimize mechanisms shared by independent processes to help maintain isolation",
+          "value": "Minimize mechanisms shared by independent processes to help maintain isolation"
+        },
+        {
+          "label": "Give all processes the same privileges",
+          "value": "Give all processes the same privileges"
+        },
+        {
+          "label": "Make every component use a single shared account",
+          "value": "Make every component use a single shared account"
+        },
+        {
+          "label": "Ensure every process has access to all system resources",
+          "value": "Ensure every process has access to all system resources"
+        }
+      ],
+      "correctAnswer": "Minimize mechanisms shared by independent processes to help maintain isolation",
+      "explanation": "Source: 25_Security_Requirements_and_Secure_Design.pdf, slide 25."
+    },
+    {
+      "id": 133,
+      "prompt": "Why does the slide recommend allowlists over blocklists?",
+      "type": "multiple-choice",
+      "choices": [
+        {
+          "label": "Allowlists define a finite set of permitted items while blocklists try to enumerate dangerous items and implicitly allow everything else",
+          "value": "Allowlists define a finite set of permitted items while blocklists try to enumerate dangerous items and implicitly allow everything else"
+        },
+        {
+          "label": "Blocklists are always shorter and easier to maintain",
+          "value": "Blocklists are always shorter and easier to maintain"
+        },
+        {
+          "label": "Allowlists permit every possible input",
+          "value": "Allowlists permit every possible input"
+        },
+        {
+          "label": "Blocklists cannot be updated",
+          "value": "Blocklists cannot be updated"
+        }
+      ],
+      "correctAnswer": "Allowlists define a finite set of permitted items while blocklists try to enumerate dangerous items and implicitly allow everything else",
+      "explanation": "Source: 25_Security_Requirements_and_Secure_Design.pdf, slide 15."
+    },
+    {
+      "id": 134,
+      "prompt": "Which are examples of secure-by-default practices listed in the design slides?",
+      "type": "multi-select",
+      "choices": [
+        {
+          "label": "No default passwords",
+          "value": "No default passwords"
+        },
+        {
+          "label": "Least privilege built in",
+          "value": "Least privilege built in"
+        },
+        {
+          "label": "Disable potentially dangerous options by default",
+          "value": "Disable potentially dangerous options by default"
+        },
+        {
+          "label": "Enable security and privacy features by default",
+          "value": "Enable security and privacy features by default"
+        },
+        {
+          "label": "Enable every network port by default",
+          "value": "Enable every network port by default"
+        }
+      ],
+      "correctAnswer": "No default passwords,Least privilege built in,Disable potentially dangerous options by default,Enable security and privacy features by default",
+      "explanation": "Source: 25_Security_Requirements_and_Secure_Design.pdf, slide 18."
+    },
+    {
+      "id": 135,
+      "prompt": "Which are examples of secure software testing activities described in the secure coding deck?",
+      "type": "multi-select",
+      "choices": [
+        {
+          "label": "Functional Verification Testing",
+          "value": "Functional Verification Testing"
+        },
+        {
+          "label": "System Verification Testing",
+          "value": "System Verification Testing"
+        },
+        {
+          "label": "Dynamic Application Security Testing",
+          "value": "Dynamic Application Security Testing"
+        },
+        {
+          "label": "Interactive Application Security Testing",
+          "value": "Interactive Application Security Testing"
+        },
+        {
+          "label": "Ignoring regression tests",
+          "value": "Ignoring regression tests"
+        }
+      ],
+      "correctAnswer": "Functional Verification Testing,System Verification Testing,Dynamic Application Security Testing,Interactive Application Security Testing",
+      "explanation": "Source: 26_Secure_Coding_and_Testing.pdf, slides 11 and 14–19."
+    },
+    {
+      "id": 136,
+      "prompt": "Which strategies are listed for addressing the Android custom-permission security problem?",
+      "type": "multi-select",
+      "choices": [
+        {
+          "label": "Prevention strategies",
+          "value": "Prevention strategies"
+        },
+        {
+          "label": "Detection strategies",
+          "value": "Detection strategies"
+        },
+        {
+          "label": "Mitigation strategies",
+          "value": "Mitigation strategies"
+        },
+        {
+          "label": "Obfuscation strategies",
+          "value": "Obfuscation strategies"
+        }
+      ],
+      "correctAnswer": "Prevention strategies,Detection strategies,Mitigation strategies",
+      "explanation": "Source: 13_Exhaustive_Analysis_Prevention_Example.pdf, slides 17–20."
+    },
+    {
+      "id": 137,
+      "prompt": "What is the goal of prevention strategies in the custom-permission example?",
+      "type": "multiple-choice",
+      "choices": [
+        {
+          "label": "Proactively identify framework design flaws during early design stages",
+          "value": "Proactively identify framework design flaws during early design stages"
+        },
+        {
+          "label": "Wait until users report application crashes",
+          "value": "Wait until users report application crashes"
+        },
+        {
+          "label": "Hide permission names from developers",
+          "value": "Hide permission names from developers"
+        },
+        {
+          "label": "Replace all app permissions with passwords",
+          "value": "Replace all app permissions with passwords"
+        }
+      ],
+      "correctAnswer": "Proactively identify framework design flaws during early design stages",
+      "explanation": "Source: 13_Exhaustive_Analysis_Prevention_Example.pdf, slide 18."
+    },
+    {
+      "id": 138,
+      "prompt": "What does model checking do in formal verification?",
+      "type": "multiple-choice",
+      "choices": [
+        {
+          "label": "Exhaustively explores the state space of a model to verify specified properties",
+          "value": "Exhaustively explores the state space of a model to verify specified properties"
+        },
+        {
+          "label": "Runs a few randomly selected tests on the executable",
+          "value": "Runs a few randomly selected tests on the executable"
+        },
+        {
+          "label": "Checks only the source-code formatting",
+          "value": "Checks only the source-code formatting"
+        },
+        {
+          "label": "Uses a human reviewer without a formal model",
+          "value": "Uses a human reviewer without a formal model"
+        }
+      ],
+      "correctAnswer": "Exhaustively explores the state space of a model to verify specified properties",
+      "explanation": "Source: 16_FormalMethods.pdf, slides 10–11."
+    },
+    {
+      "id": 139,
+      "prompt": "What is a key limitation of model checking described in the formal methods slides?",
+      "type": "multiple-choice",
+      "choices": [
+        {
+          "label": "The state space must be finite and may be too large or infinite",
+          "value": "The state space must be finite and may be too large or infinite"
+        },
+        {
+          "label": "It cannot analyze any security properties",
+          "value": "It cannot analyze any security properties"
+        },
+        {
+          "label": "It always requires production data",
+          "value": "It always requires production data"
+        },
+        {
+          "label": "It only works on Android user interfaces",
+          "value": "It only works on Android user interfaces"
+        }
+      ],
+      "correctAnswer": "The state space must be finite and may be too large or infinite",
+      "explanation": "Source: 16_FormalMethods.pdf, slides 10–13."
+    },
+    {
+      "id": 140,
+      "prompt": "How does theorem proving differ from model checking in the slides?",
+      "type": "multiple-choice",
+      "choices": [
+        {
+          "label": "It can reason about infinite state spaces without exhaustively visiting every state",
+          "value": "It can reason about infinite state spaces without exhaustively visiting every state"
+        },
+        {
+          "label": "It always exhaustively enumerates every state",
+          "value": "It always exhaustively enumerates every state"
+        },
+        {
+          "label": "It requires no human assistance",
+          "value": "It requires no human assistance"
+        },
+        {
+          "label": "It only analyzes runtime logs",
+          "value": "It only analyzes runtime logs"
+        }
+      ],
+      "correctAnswer": "It can reason about infinite state spaces without exhaustively visiting every state",
+      "explanation": "Source: 16_FormalMethods.pdf, slides 14–15."
+    },
+    {
+      "id": 141,
+      "prompt": "What is the defining scope limitation of bounded verification?",
+      "type": "multiple-choice",
+      "choices": [
+        {
+          "label": "It exhaustively analyzes all cases within a specified scope or bound",
+          "value": "It exhaustively analyzes all cases within a specified scope or bound"
+        },
+        {
+          "label": "It tests only one randomly selected execution",
+          "value": "It tests only one randomly selected execution"
+        },
+        {
+          "label": "It proves correctness for every possible unbounded input",
+          "value": "It proves correctness for every possible unbounded input"
+        },
+        {
+          "label": "It does not use a system model",
+          "value": "It does not use a system model"
+        }
+      ],
+      "correctAnswer": "It exhaustively analyzes all cases within a specified scope or bound",
+      "explanation": "Source: 16_FormalMethods.pdf, slides 8 and 16–18."
+    },
+    {
+      "id": 142,
+      "prompt": "What is a Security Operations Center (SOC) responsible for according to the operational security slides?",
+      "type": "multiple-choice",
+      "choices": [
+        {
+          "label": "Monitoring security activity and coordinating detection and response",
+          "value": "Monitoring security activity and coordinating detection and response"
+        },
+        {
+          "label": "Writing application user interfaces",
+          "value": "Writing application user interfaces"
+        },
+        {
+          "label": "Issuing software licenses",
+          "value": "Issuing software licenses"
+        },
+        {
+          "label": "Replacing the software development team",
+          "value": "Replacing the software development team"
+        }
+      ],
+      "correctAnswer": "Monitoring security activity and coordinating detection and response",
+      "explanation": "Source: 15_Operational_Security_Management.pdf, slides 14 and 17–19."
+    },
+    {
+      "id": 143,
+      "prompt": "Which activities are included in the SOC preparation planning and prevention stage?",
+      "type": "multiple-choice",
+      "choices": [
+        {
+          "label": "Asset inventory",
+          "value": "Asset inventory"
+        },
+        {
+          "label": "Routine maintenance and preparation",
+          "value": "Routine maintenance and preparation"
+        },
+        {
+          "label": "Incident response planning",
+          "value": "Incident response planning"
+        },
+        {
+          "label": "Regular testing",
+          "value": "Regular testing"
+        },
+        {
+          "label": "Ignoring system updates",
+          "value": "Ignoring system updates"
+        }
+      ],
+      "correctAnswer": "Asset inventory",
+      "explanation": "Source: 15_Operational_Security_Management.pdf, slide 17."
+    },
+    {
+      "id": 144,
+      "prompt": "What should happen to an incident response plan according to the operational security slides?",
+      "type": "multiple-choice",
+      "choices": [
+        {
+          "label": "It should be created communicated tested and evaluated",
+          "value": "It should be created communicated tested and evaluated"
+        },
+        {
+          "label": "It should be kept secret from the response team",
+          "value": "It should be kept secret from the response team"
+        },
+        {
+          "label": "It should be written only after an incident",
+          "value": "It should be written only after an incident"
+        },
+        {
+          "label": "It should never be revised",
+          "value": "It should never be revised"
+        }
+      ],
+      "correctAnswer": "It should be created communicated tested and evaluated",
+      "explanation": "Source: 15_Operational_Security_Management.pdf, slide 16."
+    },
+    {
+      "id": 145,
+      "prompt": "For a custom Android permission defined at the signature protection level, what must be true of the requesting app?",
+      "type": "multiple-choice",
+      "choices": [
+        {
+          "label": "It must be signed with the same certificate as the app defining the permission",
+          "value": "It must be signed with the same certificate as the app defining the permission"
+        },
+        {
+          "label": "It must be installed from the same app store",
+          "value": "It must be installed from the same app store"
+        },
+        {
+          "label": "It must run in the same Linux process",
+          "value": "It must run in the same Linux process"
+        },
+        {
+          "label": "It must use the same package name",
+          "value": "It must use the same package name"
+        }
+      ],
+      "correctAnswer": "It must be signed with the same certificate as the app defining the permission",
+      "explanation": "Source: 13_Exhaustive_Analysis_Prevention_Example.pdf, slides 4–8."
+    },
+    {
+      "id": 146,
+      "prompt": "Why does the identical custom permission challenge create a security concern?",
+      "type": "multiple-choice",
+      "choices": [
+        {
+          "label": "A small design flaw in the custom-permission protocol can compromise the intended protection",
+          "value": "A small design flaw in the custom-permission protocol can compromise the intended protection"
+        },
+        {
+          "label": "Android cannot define custom permissions",
+          "value": "Android cannot define custom permissions"
+        },
+        {
+          "label": "Signature permissions are always granted to every app",
+          "value": "Signature permissions are always granted to every app"
+        },
+        {
+          "label": "Custom permissions prevent all inter-app communication",
+          "value": "Custom permissions prevent all inter-app communication"
+        }
+      ],
+      "correctAnswer": "A small design flaw in the custom-permission protocol can compromise the intended protection",
+      "explanation": "Source: 13_Exhaustive_Analysis_Prevention_Example.pdf, slides 9–16."
+    },
+    {
+      "id": 147,
+      "prompt": "Which activities are listed as part of SOC preparation planning and prevention?",
+      "type": "multi-select",
+      "choices": [
+        {
+          "label": "Asset inventory",
+          "value": "Asset inventory"
+        },
+        {
+          "label": "Routine maintenance and preparation",
+          "value": "Routine maintenance and preparation"
+        },
+        {
+          "label": "Incident response planning",
+          "value": "Incident response planning"
+        },
+        {
+          "label": "Regular testing",
+          "value": "Regular testing"
+        },
+        {
+          "label": "Post-mortem refinement only",
+          "value": "Post-mortem refinement only"
+        }
+      ],
+      "correctAnswer": "Asset inventory,Routine maintenance and preparation,Incident response planning,Regular testing",
+      "explanation": "Source: 15_Operational_Security_Management.pdf, slide 17."
     }
   ]
 }
