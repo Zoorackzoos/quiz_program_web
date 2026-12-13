@@ -112,17 +112,42 @@ def main(
         print(tab_amount_main, "main")
         tab_amount_main += "\t"
 
-    choices = get_choices(
-        tab_amount_get_choices=tab_amount_main,
-        show_prints_get_choices=show_prints_main,
-        json_file_path_get_choices=json_file_path_main
-    )
+    if json_file_path_main is not None:
+        if show_prints_main:
+            print(tab_amount_main,"main --> json_file_path_main was not None")
 
-    # Shuffle a copy so the original input data is not modified in memory.
-    shuffled = list(choices)
-    random.shuffle(shuffled)
+        print(tab_amount_main,"reading...")
+        with open(json_file_path_main, "r", encoding="utf-8") as file:
+            data = json.load(file)
 
-    print(json.dumps(shuffled, indent=2, ensure_ascii=False))
+        print(tab_amount_main,"shuffling...")
+        for i in range(len(data["questions"])):
+            print(tab_amount_main,data["questions"][i])
+            try:
+                #you don't need a assignment ig
+                random.shuffle(data["questions"][i]["choices"])
+            except KeyError:
+                print(tab_amount_main+"\t","KeyError so most likely ran into a text input. not shuffling.")
+
+        print(tab_amount_main,"writing...")
+        with open(json_file_path_main, "w", encoding="utf-8") as f:
+            json.dump(data, f, indent=4)
+
+    else:
+        if show_prints_main:
+            print(tab_amount_main,"main --> json_file_path_main was  None")
+
+        choices = get_choices(
+            tab_amount_get_choices=tab_amount_main,
+            show_prints_get_choices=show_prints_main,
+            json_file_path_get_choices=json_file_path_main
+        )
+
+        # Shuffle a copy so the original input data is not modified in memory.
+        shuffled = list(choices)
+        random.shuffle(shuffled)
+
+        print(json.dumps(shuffled, indent=2, ensure_ascii=False))
 
 if __name__ == "__main__":
     tab_amount = ""
@@ -130,6 +155,7 @@ if __name__ == "__main__":
 
     if show_prints:
         print(tab_amount,"program started")
+        tab_amount += "\t"
 
     path_to_json_file = (
         Path(__file__).resolve().parents[1]
