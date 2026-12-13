@@ -1285,11 +1285,11 @@
     ]
   };
 
-  // modules/csce-469-midterm-practice-security.json
-  var csce_469_midterm_practice_security_default = {
-    id: "csce-469-midterm-practice-security",
+  // modules/csce-469-midterm-practice.json
+  var csce_469_midterm_practice_default = {
+    id: "csce-469-midterm-practice",
     title: "CSCE 469 Midterm Practice: Cybersecurity Core Concepts",
-    description: "Comprehensive practice questions based on CSCE 469 cybersecurity slides 03-07, 11, and 12. Excludes introductions, project proposals, and Android-focused decks. Explanations include deck and slide references for review.",
+    description: "Comprehensive practice questions based on CSCE 469 cybersecurity slides 03-07, 11, and 12. Excludes introductions, project proposals, and Android-focused decks. Explanations include deck and slide references for review. This question set is currently bugged. Most answers are A =(. I will *definitely* fix this =(.",
     image: "assets/caracture_of_my_cyber_sec_teacher.png",
     questions: [
       {
@@ -1302,16 +1302,16 @@
             value: "A condition of freedom from risk or danger, never absolute"
           },
           {
-            label: "A collection of hardware, software, policies, and procedures",
-            value: "A collection of hardware, software, policies, and procedures"
+            label: "Compliance with every applicable regulation",
+            value: "Compliance with every applicable regulation"
           },
           {
             label: "A guarantee that no incident will occur",
             value: "A guarantee that no incident will occur"
           },
           {
-            label: "Compliance with every applicable regulation",
-            value: "Compliance with every applicable regulation"
+            label: "A collection of hardware, software, policies, and procedures",
+            value: "A collection of hardware, software, policies, and procedures"
           }
         ],
         correctAnswer: "A condition of freedom from risk or danger, never absolute",
@@ -1323,20 +1323,20 @@
         type: "multi-select",
         choices: [
           {
-            label: "Confidentiality",
-            value: "confidentiality"
-          },
-          {
-            label: "Integrity",
-            value: "integrity"
-          },
-          {
             label: "Availability",
             value: "availability"
           },
           {
             label: "Accountability",
             value: "accountability"
+          },
+          {
+            label: "Integrity",
+            value: "integrity"
+          },
+          {
+            label: "Confidentiality",
+            value: "confidentiality"
           }
         ],
         correctAnswer: "availability,confidentiality,integrity",
@@ -1348,20 +1348,20 @@
         type: "multiple-choice",
         choices: [
           {
-            label: "Integrity",
-            value: "Integrity"
-          },
-          {
             label: "Confidentiality",
             value: "Confidentiality"
           },
           {
-            label: "Availability",
-            value: "Availability"
+            label: "Integrity",
+            value: "Integrity"
           },
           {
             label: "Resilience",
             value: "Resilience"
+          },
+          {
+            label: "Availability",
+            value: "Availability"
           }
         ],
         correctAnswer: "Integrity",
@@ -1384,16 +1384,16 @@
             value: "A vulnerability is a weakness; an exploit is a method that takes advantage of it"
           },
           {
+            label: "They are interchangeable terms",
+            value: "They are interchangeable terms"
+          },
+          {
             label: "A vulnerability is an attack; an exploit is the damaged asset",
             value: "A vulnerability is an attack; an exploit is the damaged asset"
           },
           {
             label: "A vulnerability is the impact; an exploit is the probability of attack",
             value: "A vulnerability is the impact; an exploit is the probability of attack"
-          },
-          {
-            label: "They are interchangeable terms",
-            value: "They are interchangeable terms"
           }
         ],
         correctAnswer: "A vulnerability is a weakness; an exploit is a method that takes advantage of it",
@@ -1434,16 +1434,16 @@
             value: "Outsourcing payment-card transactions to a third party"
           },
           {
+            label: "Eliminating every asset",
+            value: "Eliminating every asset"
+          },
+          {
             label: "Turning off all security controls",
             value: "Turning off all security controls"
           },
           {
             label: "Accepting an unassessed risk",
             value: "Accepting an unassessed risk"
-          },
-          {
-            label: "Eliminating every asset",
-            value: "Eliminating every asset"
           }
         ],
         correctAnswer: "Outsourcing payment-card transactions to a third party",
@@ -1455,16 +1455,16 @@
         type: "multiple-choice",
         choices: [
           {
-            label: "Accountability",
-            value: "Accountability"
-          },
-          {
             label: "Authorization",
             value: "Authorization"
           },
           {
             label: "Availability",
             value: "Availability"
+          },
+          {
+            label: "Accountability",
+            value: "Accountability"
           },
           {
             label: "Administration",
@@ -1480,12 +1480,12 @@
         type: "multiple-choice",
         choices: [
           {
-            label: "No implicit trust is granted solely because of network location or asset ownership",
-            value: "No implicit trust is granted solely because of network location or asset ownership"
-          },
-          {
             label: "Internal-network users are trusted by default",
             value: "Internal-network users are trusted by default"
+          },
+          {
+            label: "No implicit trust is granted solely because of network location or asset ownership",
+            value: "No implicit trust is granted solely because of network location or asset ownership"
           },
           {
             label: "A perimeter firewall makes further authorization unnecessary",
@@ -1520,12 +1520,12 @@
             value: "Ship default credentials for administrator convenience"
           },
           {
-            label: "Enable all services so users can choose later",
-            value: "Enable all services so users can choose later"
-          },
-          {
             label: "Hide the default password in documentation",
             value: "Hide the default password in documentation"
+          },
+          {
+            label: "Enable all services so users can choose later",
+            value: "Enable all services so users can choose later"
           }
         ],
         correctAnswer: "Require password changes and make unnecessary features or open ports opt-in",
@@ -1537,8 +1537,8 @@
         type: "multiple-choice",
         choices: [
           {
-            label: "Use multiple, layered countermeasures so one missed attack may be caught by another",
-            value: "Use multiple, layered countermeasures so one missed attack may be caught by another"
+            label: "Put every service on one trusted network",
+            value: "Put every service on one trusted network"
           },
           {
             label: "Rely on one exceptionally strong control",
@@ -1549,8 +1549,8 @@
             value: "Hide implementation details as the only control"
           },
           {
-            label: "Put every service on one trusted network",
-            value: "Put every service on one trusted network"
+            label: "Use multiple, layered countermeasures so one missed attack may be caught by another",
+            value: "Use multiple, layered countermeasures so one missed attack may be caught by another"
           }
         ],
         correctAnswer: "Use multiple, layered countermeasures so one missed attack may be caught by another",
@@ -1562,20 +1562,20 @@
         type: "multiple-choice",
         choices: [
           {
-            label: "Being compliant does not necessarily mean being secure",
-            value: "Being compliant does not necessarily mean being secure"
-          },
-          {
-            label: "Compliance guarantees perfect security",
-            value: "Compliance guarantees perfect security"
+            label: "Compliance applies only to physical security",
+            value: "Compliance applies only to physical security"
           },
           {
             label: "Security makes all laws unnecessary",
             value: "Security makes all laws unnecessary"
           },
           {
-            label: "Compliance applies only to physical security",
-            value: "Compliance applies only to physical security"
+            label: "Being compliant does not necessarily mean being secure",
+            value: "Being compliant does not necessarily mean being secure"
+          },
+          {
+            label: "Compliance guarantees perfect security",
+            value: "Compliance guarantees perfect security"
           }
         ],
         correctAnswer: "Being compliant does not necessarily mean being secure",
@@ -1591,12 +1591,12 @@
             value: "Never develop or use your own cryptography"
           },
           {
-            label: "Always keep the algorithm secret",
-            value: "Always keep the algorithm secret"
-          },
-          {
             label: "Use the shortest possible key",
             value: "Use the shortest possible key"
+          },
+          {
+            label: "Always keep the algorithm secret",
+            value: "Always keep the algorithm secret"
           },
           {
             label: "Encrypt every message with a public key",
@@ -1619,12 +1619,12 @@
         type: "multiple-choice",
         choices: [
           {
-            label: "The algorithm should be open, published, and available; keys provide secrecy",
-            value: "The algorithm should be open, published, and available; keys provide secrecy"
-          },
-          {
             label: "The algorithm must be secret but keys may be public",
             value: "The algorithm must be secret but keys may be public"
+          },
+          {
+            label: "The algorithm should be open, published, and available; keys provide secrecy",
+            value: "The algorithm should be open, published, and available; keys provide secrecy"
           },
           {
             label: "Both algorithm and key must be secret",
@@ -1644,10 +1644,6 @@
         type: "multiple-choice",
         choices: [
           {
-            label: "Ciphertext-only",
-            value: "Ciphertext-only"
-          },
-          {
             label: "Known-plaintext",
             value: "Known-plaintext"
           },
@@ -1658,6 +1654,10 @@
           {
             label: "Chosen-ciphertext",
             value: "Chosen-ciphertext"
+          },
+          {
+            label: "Ciphertext-only",
+            value: "Ciphertext-only"
           }
         ],
         correctAnswer: "Ciphertext-only",
@@ -1669,20 +1669,20 @@
         type: "multiple-choice",
         choices: [
           {
-            label: "One-time pad",
-            value: "One-time pad"
-          },
-          {
-            label: "AES",
-            value: "AES"
-          },
-          {
             label: "RSA",
             value: "RSA"
           },
           {
             label: "SHA-3",
             value: "SHA-3"
+          },
+          {
+            label: "AES",
+            value: "AES"
+          },
+          {
+            label: "One-time pad",
+            value: "One-time pad"
           }
         ],
         correctAnswer: "One-time pad",
@@ -1694,10 +1694,6 @@
         type: "multiple-choice",
         choices: [
           {
-            label: "Produce a fixed-length output from an arbitrary-length input",
-            value: "Produce a fixed-length output from an arbitrary-length input"
-          },
-          {
             label: "Recover an input exactly from a digest",
             value: "Recover an input exactly from a digest"
           },
@@ -1708,6 +1704,10 @@
           {
             label: "Hide a message inside an image",
             value: "Hide a message inside an image"
+          },
+          {
+            label: "Produce a fixed-length output from an arbitrary-length input",
+            value: "Produce a fixed-length output from an arbitrary-length input"
           }
         ],
         correctAnswer: "Produce a fixed-length output from an arbitrary-length input",
@@ -1719,10 +1719,6 @@
         type: "multiple-choice",
         choices: [
           {
-            label: "Message integrity and sender authentication, not confidentiality",
-            value: "Message integrity and sender authentication, not confidentiality"
-          },
-          {
             label: "Confidentiality only",
             value: "Confidentiality only"
           },
@@ -1733,6 +1729,10 @@
           {
             label: "Key escrow",
             value: "Key escrow"
+          },
+          {
+            label: "Message integrity and sender authentication, not confidentiality",
+            value: "Message integrity and sender authentication, not confidentiality"
           }
         ],
         correctAnswer: "Message integrity and sender authentication, not confidentiality",
@@ -1744,12 +1744,12 @@
         type: "multiple-choice",
         choices: [
           {
-            label: "Asymmetric cryptography is much slower, so symmetric crypto protects message traffic",
-            value: "Asymmetric cryptography is much slower, so symmetric crypto protects message traffic"
-          },
-          {
             label: "Symmetric cryptography cannot encrypt messages",
             value: "Symmetric cryptography cannot encrypt messages"
+          },
+          {
+            label: "Asymmetric cryptography is much slower, so symmetric crypto protects message traffic",
+            value: "Asymmetric cryptography is much slower, so symmetric crypto protects message traffic"
           },
           {
             label: "Public keys are always secret",
@@ -1769,20 +1769,20 @@
         type: "multi-select",
         choices: [
           {
-            label: "Origin authentication",
-            value: "authentication"
+            label: "Confidentiality by itself",
+            value: "confidentiality"
           },
           {
-            label: "Integrity",
-            value: "integrity"
+            label: "Origin authentication",
+            value: "authentication"
           },
           {
             label: "Non-repudiation",
             value: "nonrepudiation"
           },
           {
-            label: "Confidentiality by itself",
-            value: "confidentiality"
+            label: "Integrity",
+            value: "integrity"
           }
         ],
         correctAnswer: "authentication,integrity,nonrepudiation",
@@ -1794,6 +1794,10 @@
         type: "multiple-choice",
         choices: [
           {
+            label: "Eliminates the need for authentication",
+            value: "Eliminates the need for authentication"
+          },
+          {
             label: "Signs public keys or certificates so recipients can verify their integrity and binding",
             value: "Signs public keys or certificates so recipients can verify their integrity and binding"
           },
@@ -1804,10 +1808,6 @@
           {
             label: "Encrypts all application data with one global key",
             value: "Encrypts all application data with one global key"
-          },
-          {
-            label: "Eliminates the need for authentication",
-            value: "Eliminates the need for authentication"
           }
         ],
         correctAnswer: "Signs public keys or certificates so recipients can verify their integrity and binding",
@@ -1827,12 +1827,12 @@
             value: "It lets the server decrypt the password"
           },
           {
-            label: "It makes the hash algorithm secret",
-            value: "It makes the hash algorithm secret"
-          },
-          {
             label: "It replaces the need for a password",
             value: "It replaces the need for a password"
+          },
+          {
+            label: "It makes the hash algorithm secret",
+            value: "It makes the hash algorithm secret"
           }
         ],
         correctAnswer: "It makes dictionary attacks more expensive by varying the input to the public hash",
@@ -1848,16 +1848,16 @@
             value: "Equivalent strength with much smaller keys, helpful for less powerful IoT devices"
           },
           {
+            label: "It is unconditionally secure",
+            value: "It is unconditionally secure"
+          },
+          {
             label: "It requires no key management",
             value: "It requires no key management"
           },
           {
             label: "It is a symmetric cipher",
             value: "It is a symmetric cipher"
-          },
-          {
-            label: "It is unconditionally secure",
-            value: "It is unconditionally secure"
           }
         ],
         correctAnswer: "Equivalent strength with much smaller keys, helpful for less powerful IoT devices",
@@ -1869,12 +1869,12 @@
         type: "multi-select",
         choices: [
           {
-            label: "Objects",
-            value: "objects"
-          },
-          {
             label: "Operations",
             value: "operations"
+          },
+          {
+            label: "Objects",
+            value: "objects"
           },
           {
             label: "Attributes",
@@ -1894,16 +1894,16 @@
         type: "multiple-choice",
         choices: [
           {
-            label: "Verify digitally signed public-key certificates from a trusted KDC/CA",
-            value: "Verify digitally signed public-key certificates from a trusted KDC/CA"
-          },
-          {
             label: "Use an unsigned public-key directory",
             value: "Use an unsigned public-key directory"
           },
           {
             label: "Turn off all logging",
             value: "Turn off all logging"
+          },
+          {
+            label: "Verify digitally signed public-key certificates from a trusted KDC/CA",
+            value: "Verify digitally signed public-key certificates from a trusted KDC/CA"
           },
           {
             label: "Use only a longer plaintext message",
@@ -1919,20 +1919,20 @@
         type: "multiple-choice",
         choices: [
           {
-            label: "The complete set of possible vulnerabilities is generally unknown",
-            value: "The complete set of possible vulnerabilities is generally unknown"
-          },
-          {
-            label: "Security has no requirements",
-            value: "Security has no requirements"
+            label: "Security affects only source code",
+            value: "Security affects only source code"
           },
           {
             label: "Performance cannot be measured",
             value: "Performance cannot be measured"
           },
           {
-            label: "Security affects only source code",
-            value: "Security affects only source code"
+            label: "The complete set of possible vulnerabilities is generally unknown",
+            value: "The complete set of possible vulnerabilities is generally unknown"
+          },
+          {
+            label: "Security has no requirements",
+            value: "Security has no requirements"
           }
         ],
         correctAnswer: "The complete set of possible vulnerabilities is generally unknown",
@@ -1944,20 +1944,20 @@
         type: "multiple-choice",
         choices: [
           {
-            label: "Static program analysis",
-            value: "Static program analysis"
-          },
-          {
-            label: "Dynamic program analysis",
-            value: "Dynamic program analysis"
+            label: "Penetration testing only",
+            value: "Penetration testing only"
           },
           {
             label: "Adaptive mechanisms",
             value: "Adaptive mechanisms"
           },
           {
-            label: "Penetration testing only",
-            value: "Penetration testing only"
+            label: "Static program analysis",
+            value: "Static program analysis"
+          },
+          {
+            label: "Dynamic program analysis",
+            value: "Dynamic program analysis"
           }
         ],
         correctAnswer: "Static program analysis",
@@ -1969,12 +1969,12 @@
         type: "multiple-choice",
         choices: [
           {
-            label: "Dynamic program analysis",
-            value: "Dynamic program analysis"
-          },
-          {
             label: "Static program analysis",
             value: "Static program analysis"
+          },
+          {
+            label: "Dynamic program analysis",
+            value: "Dynamic program analysis"
           },
           {
             label: "Formal verification only",
@@ -1994,20 +1994,20 @@
         type: "multiple-choice",
         choices: [
           {
-            label: "Formal verification",
-            value: "Formal verification"
-          },
-          {
-            label: "Fuzzing",
-            value: "Fuzzing"
-          },
-          {
             label: "Network segmentation",
             value: "Network segmentation"
           },
           {
+            label: "Formal verification",
+            value: "Formal verification"
+          },
+          {
             label: "Role mining",
             value: "Role mining"
+          },
+          {
+            label: "Fuzzing",
+            value: "Fuzzing"
           }
         ],
         correctAnswer: "Formal verification",
@@ -2019,16 +2019,16 @@
         type: "multiple-choice",
         choices: [
           {
+            label: "A ciphertext-only attack",
+            value: "A ciphertext-only attack"
+          },
+          {
             label: "Adaptive mechanisms",
             value: "Adaptive mechanisms"
           },
           {
             label: "Static analysis",
             value: "Static analysis"
-          },
-          {
-            label: "A ciphertext-only attack",
-            value: "A ciphertext-only attack"
           },
           {
             label: "Mandatory access control",
@@ -2069,28 +2069,28 @@
         type: "multi-select",
         choices: [
           {
+            label: "Software patching",
+            value: "patching"
+          },
+          {
             label: "Security requirements",
             value: "requirements"
-          },
-          {
-            label: "Threat modeling",
-            value: "threatmodeling"
-          },
-          {
-            label: "Security architecture",
-            value: "architecture"
-          },
-          {
-            label: "Validation and verification",
-            value: "vv"
           },
           {
             label: "Penetration testing",
             value: "pentesting"
           },
           {
-            label: "Software patching",
-            value: "patching"
+            label: "Threat modeling",
+            value: "threatmodeling"
+          },
+          {
+            label: "Validation and verification",
+            value: "vv"
+          },
+          {
+            label: "Security architecture",
+            value: "architecture"
           }
         ],
         correctAnswer: "architecture,patching,pentesting,requirements,threatmodeling,vv",
@@ -2109,12 +2109,12 @@
         type: "multiple-choice",
         choices: [
           {
-            label: "Subsystems, trust boundaries, and data flow",
-            value: "Subsystems, trust boundaries, and data flow"
-          },
-          {
             label: "Only user-interface colors",
             value: "Only user-interface colors"
+          },
+          {
+            label: "Subsystems, trust boundaries, and data flow",
+            value: "Subsystems, trust boundaries, and data flow"
           },
           {
             label: "Only source-file names",
@@ -2134,20 +2134,20 @@
         type: "multiple-choice",
         choices: [
           {
-            label: "Protection, detection, and recovery",
-            value: "Protection, detection, and recovery"
-          },
-          {
             label: "Confidentiality, performance, and cost",
             value: "Confidentiality, performance, and cost"
           },
           {
-            label: "Scanning, encryption, and compliance",
-            value: "Scanning, encryption, and compliance"
-          },
-          {
             label: "People, product, and profit",
             value: "People, product, and profit"
+          },
+          {
+            label: "Protection, detection, and recovery",
+            value: "Protection, detection, and recovery"
+          },
+          {
+            label: "Scanning, encryption, and compliance",
+            value: "Scanning, encryption, and compliance"
           }
         ],
         correctAnswer: "Protection, detection, and recovery",
@@ -2159,20 +2159,20 @@
         type: "multiple-choice",
         choices: [
           {
-            label: "Authorization, accountability, and non-repudiation",
-            value: "Authorization, accountability, and non-repudiation"
+            label: "Writing a public vulnerability report",
+            value: "Writing a public vulnerability report"
           },
           {
-            label: "Restoring a damaged system",
-            value: "Restoring a damaged system"
+            label: "Authorization, accountability, and non-repudiation",
+            value: "Authorization, accountability, and non-repudiation"
           },
           {
             label: "Monitoring a manifestation of a threat",
             value: "Monitoring a manifestation of a threat"
           },
           {
-            label: "Writing a public vulnerability report",
-            value: "Writing a public vulnerability report"
+            label: "Restoring a damaged system",
+            value: "Restoring a damaged system"
           }
         ],
         correctAnswer: "Authorization, accountability, and non-repudiation",
@@ -2192,12 +2192,12 @@
             value: "False negative"
           },
           {
-            label: "Threat realization",
-            value: "Threat realization"
-          },
-          {
             label: "Formal proof",
             value: "Formal proof"
+          },
+          {
+            label: "Threat realization",
+            value: "Threat realization"
           }
         ],
         correctAnswer: "False positive",
@@ -2209,20 +2209,20 @@
         type: "multiple-choice",
         choices: [
           {
-            label: "They over-approximate software behavior",
-            value: "They over-approximate software behavior"
-          },
-          {
-            label: "They execute too few test cases",
-            value: "They execute too few test cases"
+            label: "They require no implementation logic",
+            value: "They require no implementation logic"
           },
           {
             label: "They always use random input",
             value: "They always use random input"
           },
           {
-            label: "They require no implementation logic",
-            value: "They require no implementation logic"
+            label: "They execute too few test cases",
+            value: "They execute too few test cases"
+          },
+          {
+            label: "They over-approximate software behavior",
+            value: "They over-approximate software behavior"
           }
         ],
         correctAnswer: "They over-approximate software behavior",
@@ -2234,20 +2234,20 @@
         type: "multiple-choice",
         choices: [
           {
-            label: "They under-approximate software behavior",
-            value: "They under-approximate software behavior"
-          },
-          {
-            label: "They analyze every possible execution",
-            value: "They analyze every possible execution"
+            label: "They always produce formal guarantees",
+            value: "They always produce formal guarantees"
           },
           {
             label: "They do not run the system",
             value: "They do not run the system"
           },
           {
-            label: "They always produce formal guarantees",
-            value: "They always produce formal guarantees"
+            label: "They under-approximate software behavior",
+            value: "They under-approximate software behavior"
+          },
+          {
+            label: "They analyze every possible execution",
+            value: "They analyze every possible execution"
           }
         ],
         correctAnswer: "They under-approximate software behavior",
@@ -2259,20 +2259,20 @@
         type: "multiple-choice",
         choices: [
           {
-            label: "White-box penetration testing",
-            value: "White-box penetration testing"
+            label: "Passive DNS",
+            value: "Passive DNS"
           },
           {
             label: "Black-box penetration testing",
             value: "Black-box penetration testing"
           },
           {
-            label: "Blind backup testing",
-            value: "Blind backup testing"
+            label: "White-box penetration testing",
+            value: "White-box penetration testing"
           },
           {
-            label: "Passive DNS",
-            value: "Passive DNS"
+            label: "Blind backup testing",
+            value: "Blind backup testing"
           }
         ],
         correctAnswer: "White-box penetration testing",
@@ -2284,16 +2284,16 @@
         type: "multiple-choice",
         choices: [
           {
+            label: "Encrypts database rows",
+            value: "Encrypts database rows"
+          },
+          {
             label: "Feeds public interfaces random, semi-random, and malformed inputs rapidly",
             value: "Feeds public interfaces random, semi-random, and malformed inputs rapidly"
           },
           {
             label: "Proves code mathematically correct",
             value: "Proves code mathematically correct"
-          },
-          {
-            label: "Encrypts database rows",
-            value: "Encrypts database rows"
           },
           {
             label: "Assigns users to roles",
@@ -2309,20 +2309,20 @@
         type: "multiple-choice",
         choices: [
           {
-            label: "Identification uniquely names an entity; authentication proves the asserted identity is genuine",
-            value: "Identification uniquely names an entity; authentication proves the asserted identity is genuine"
+            label: "They have identical meanings",
+            value: "They have identical meanings"
           },
           {
-            label: "Identification grants permissions; authentication revokes them",
-            value: "Identification grants permissions; authentication revokes them"
+            label: "Identification uniquely names an entity; authentication proves the asserted identity is genuine",
+            value: "Identification uniquely names an entity; authentication proves the asserted identity is genuine"
           },
           {
             label: "Identification encrypts data; authentication decrypts it",
             value: "Identification encrypts data; authentication decrypts it"
           },
           {
-            label: "They have identical meanings",
-            value: "They have identical meanings"
+            label: "Identification grants permissions; authentication revokes them",
+            value: "Identification grants permissions; authentication revokes them"
           }
         ],
         correctAnswer: "Identification uniquely names an entity; authentication proves the asserted identity is genuine",
@@ -2334,10 +2334,6 @@
         type: "multiple-choice",
         choices: [
           {
-            label: "It is single-factor authentication based on something known and is commonly exposed, guessed, or cracked",
-            value: "It is single-factor authentication based on something known and is commonly exposed, guessed, or cracked"
-          },
-          {
             label: "It uses too many independent factors",
             value: "It uses too many independent factors"
           },
@@ -2348,6 +2344,10 @@
           {
             label: "It is based on a private key",
             value: "It is based on a private key"
+          },
+          {
+            label: "It is single-factor authentication based on something known and is commonly exposed, guessed, or cracked",
+            value: "It is single-factor authentication based on something known and is commonly exposed, guessed, or cracked"
           }
         ],
         correctAnswer: "It is single-factor authentication based on something known and is commonly exposed, guessed, or cracked",
@@ -2359,20 +2359,20 @@
         type: "multiple-choice",
         choices: [
           {
-            label: "A public/private key-pair asymmetric cryptosystem",
-            value: "A public/private key-pair asymmetric cryptosystem"
-          },
-          {
             label: "A shared password database",
             value: "A shared password database"
           },
           {
-            label: "A plaintext SMS-only credential",
-            value: "A plaintext SMS-only credential"
-          },
-          {
             label: "A one-time pad",
             value: "A one-time pad"
+          },
+          {
+            label: "A public/private key-pair asymmetric cryptosystem",
+            value: "A public/private key-pair asymmetric cryptosystem"
+          },
+          {
+            label: "A plaintext SMS-only credential",
+            value: "A plaintext SMS-only credential"
           }
         ],
         correctAnswer: "A public/private key-pair asymmetric cryptosystem",
@@ -2388,16 +2388,16 @@
             value: "know"
           },
           {
-            label: "Something you have/use",
-            value: "have"
-          },
-          {
             label: "Something you are",
             value: "are"
           },
           {
             label: "Something you prefer",
             value: "prefer"
+          },
+          {
+            label: "Something you have/use",
+            value: "have"
           }
         ],
         correctAnswer: "are,have,know",
@@ -2409,8 +2409,8 @@
         type: "multiple-choice",
         choices: [
           {
-            label: "They can be intercepted or viewed, face device malware/spoofing risks, and need connectivity",
-            value: "They can be intercepted or viewed, face device malware/spoofing risks, and need connectivity"
+            label: "They are a biometric factor",
+            value: "They are a biometric factor"
           },
           {
             label: "They require an HSM for every login",
@@ -2421,8 +2421,8 @@
             value: "They make phishing impossible"
           },
           {
-            label: "They are a biometric factor",
-            value: "They are a biometric factor"
+            label: "They can be intercepted or viewed, face device malware/spoofing risks, and need connectivity",
+            value: "They can be intercepted or viewed, face device malware/spoofing risks, and need connectivity"
           }
         ],
         correctAnswer: "They can be intercepted or viewed, face device malware/spoofing risks, and need connectivity",
@@ -2434,20 +2434,20 @@
         type: "multiple-choice",
         choices: [
           {
-            label: "A standard browser/platform web API for FIDO authentication",
-            value: "A standard browser/platform web API for FIDO authentication"
-          },
-          {
-            label: "A DNS encryption protocol",
-            value: "A DNS encryption protocol"
-          },
-          {
             label: "A database tokenization vault",
             value: "A database tokenization vault"
           },
           {
             label: "A network firewall rule language",
             value: "A network firewall rule language"
+          },
+          {
+            label: "A DNS encryption protocol",
+            value: "A DNS encryption protocol"
+          },
+          {
+            label: "A standard browser/platform web API for FIDO authentication",
+            value: "A standard browser/platform web API for FIDO authentication"
           }
         ],
         correctAnswer: "A standard browser/platform web API for FIDO authentication",
@@ -2463,16 +2463,16 @@
             value: "Do not transmit/store raw biometrics; generate biometric hashes locally where possible"
           },
           {
+            label: "Never account for false positives or negatives",
+            value: "Never account for false positives or negatives"
+          },
+          {
             label: "Store raw biometric recordings in a public database",
             value: "Store raw biometric recordings in a public database"
           },
           {
             label: "Use raw biometrics as a reusable password",
             value: "Use raw biometrics as a reusable password"
-          },
-          {
-            label: "Never account for false positives or negatives",
-            value: "Never account for false positives or negatives"
           }
         ],
         correctAnswer: "Do not transmit/store raw biometrics; generate biometric hashes locally where possible",
@@ -2488,16 +2488,16 @@
             value: "An active entity that interacts with a passive object"
           },
           {
+            label: "A log entry only",
+            value: "A log entry only"
+          },
+          {
             label: "A passive file or database",
             value: "A passive file or database"
           },
           {
             label: "A list of firewall rules",
             value: "A list of firewall rules"
-          },
-          {
-            label: "A log entry only",
-            value: "A log entry only"
           }
         ],
         correctAnswer: "An active entity that interacts with a passive object",
@@ -2509,20 +2509,20 @@
         type: "multiple-choice",
         choices: [
           {
-            label: "The union of rights and permissions",
-            value: "The union of rights and permissions"
-          },
-          {
-            label: "Only file-read permissions",
-            value: "Only file-read permissions"
-          },
-          {
             label: "A type of biometric template",
             value: "A type of biometric template"
           },
           {
             label: "A public-key certificate",
             value: "A public-key certificate"
+          },
+          {
+            label: "Only file-read permissions",
+            value: "Only file-read permissions"
+          },
+          {
+            label: "The union of rights and permissions",
+            value: "The union of rights and permissions"
           }
         ],
         correctAnswer: "The union of rights and permissions",
@@ -2538,16 +2538,16 @@
             value: "preventative"
           },
           {
-            label: "Detective",
-            value: "detective"
-          },
-          {
             label: "Corrective",
             value: "corrective"
           },
           {
             label: "Predictive",
             value: "predictive"
+          },
+          {
+            label: "Detective",
+            value: "detective"
           }
         ],
         correctAnswer: "corrective,detective,preventative",
@@ -2563,16 +2563,16 @@
             value: "The object owner, who can grant, change, or revoke permissions"
           },
           {
-            label: "A mandatory hierarchical label only",
-            value: "A mandatory hierarchical label only"
-          },
-          {
             label: "A real-time geolocation engine only",
             value: "A real-time geolocation engine only"
           },
           {
             label: "A certification authority",
             value: "A certification authority"
+          },
+          {
+            label: "A mandatory hierarchical label only",
+            value: "A mandatory hierarchical label only"
           }
         ],
         correctAnswer: "The object owner, who can grant, change, or revoke permissions",
@@ -2584,20 +2584,20 @@
         type: "multiple-choice",
         choices: [
           {
-            label: "The subject clearance must dominate the object sensitivity label",
-            value: "The subject clearance must dominate the object sensitivity label"
-          },
-          {
-            label: "The object owner must personally approve every request",
-            value: "The object owner must personally approve every request"
-          },
-          {
             label: "The user must have only one role",
             value: "The user must have only one role"
           },
           {
             label: "The endpoint must be on public Wi-Fi",
             value: "The endpoint must be on public Wi-Fi"
+          },
+          {
+            label: "The object owner must personally approve every request",
+            value: "The object owner must personally approve every request"
+          },
+          {
+            label: "The subject clearance must dominate the object sensitivity label",
+            value: "The subject clearance must dominate the object sensitivity label"
           }
         ],
         correctAnswer: "The subject clearance must dominate the object sensitivity label",
@@ -2613,16 +2613,16 @@
             value: "No read-up and no write-down"
           },
           {
+            label: "Write any label after hashing",
+            value: "Write any label after hashing"
+          },
+          {
             label: "No read-down and no write-up",
             value: "No read-down and no write-up"
           },
           {
             label: "Read any label after login",
             value: "Read any label after login"
-          },
-          {
-            label: "Write any label after hashing",
-            value: "Write any label after hashing"
           }
         ],
         correctAnswer: "No read-up and no write-down",
@@ -2634,20 +2634,20 @@
         type: "multiple-choice",
         choices: [
           {
-            label: "No read-down and no write-up",
-            value: "No read-down and no write-up"
-          },
-          {
-            label: "No read-up and no write-down",
-            value: "No read-up and no write-down"
-          },
-          {
             label: "No encryption and no logging",
             value: "No encryption and no logging"
           },
           {
             label: "No authentication and no authorization",
             value: "No authentication and no authorization"
+          },
+          {
+            label: "No read-down and no write-up",
+            value: "No read-down and no write-up"
+          },
+          {
+            label: "No read-up and no write-down",
+            value: "No read-up and no write-down"
           }
         ],
         correctAnswer: "No read-down and no write-up",
@@ -2659,20 +2659,20 @@
         type: "multiple-choice",
         choices: [
           {
-            label: "Conflicts of interest based on a subject\u2019s previous access",
-            value: "Conflicts of interest based on a subject\u2019s previous access"
+            label: "DDoS bandwidth exhaustion",
+            value: "DDoS bandwidth exhaustion"
           },
           {
             label: "Disk encryption performance",
             value: "Disk encryption performance"
           },
           {
-            label: "DDoS bandwidth exhaustion",
-            value: "DDoS bandwidth exhaustion"
-          },
-          {
             label: "Password hashing",
             value: "Password hashing"
+          },
+          {
+            label: "Conflicts of interest based on a subject\u2019s previous access",
+            value: "Conflicts of interest based on a subject\u2019s previous access"
           }
         ],
         correctAnswer: "Conflicts of interest based on a subject\u2019s previous access",
@@ -2688,16 +2688,16 @@
             value: "Context such as endpoint geolocation, time window, and endpoint health"
           },
           {
+            label: "Only a user\u2019s password length",
+            value: "Only a user\u2019s password length"
+          },
+          {
             label: "Only a fixed owner-selected ACL",
             value: "Only a fixed owner-selected ACL"
           },
           {
             label: "Only a public-key certificate",
             value: "Only a public-key certificate"
-          },
-          {
-            label: "Only a user\u2019s password length",
-            value: "Only a user\u2019s password length"
           }
         ],
         correctAnswer: "Context such as endpoint geolocation, time window, and endpoint health",
@@ -2709,16 +2709,16 @@
         type: "multiple-choice",
         choices: [
           {
-            label: "Identity management handles accounts, lifecycle, provisioning, roles, and password policy; governance handles access requests/reviews, entitlement creep, SoD, role optimization, and risk analytics",
-            value: "Identity management handles accounts, lifecycle, provisioning, roles, and password policy; governance handles access requests/reviews, entitlement creep, SoD, role optimization, and risk analytics"
-          },
-          {
             label: "They are exactly the same function",
             value: "They are exactly the same function"
           },
           {
             label: "Governance only creates passwords; management only audits access",
             value: "Governance only creates passwords; management only audits access"
+          },
+          {
+            label: "Identity management handles accounts, lifecycle, provisioning, roles, and password policy; governance handles access requests/reviews, entitlement creep, SoD, role optimization, and risk analytics",
+            value: "Identity management handles accounts, lifecycle, provisioning, roles, and password policy; governance handles access requests/reviews, entitlement creep, SoD, role optimization, and risk analytics"
           },
           {
             label: "Management is physical access only; governance is encryption only",
@@ -2734,20 +2734,20 @@
         type: "multiple-choice",
         choices: [
           {
-            label: "Use a hardened credential vault with checkout/in/rotation and hardened logging",
-            value: "Use a hardened credential vault with checkout/in/rotation and hardened logging"
-          },
-          {
             label: "Give every privileged user a shared permanent password",
             value: "Give every privileged user a shared permanent password"
+          },
+          {
+            label: "Store credentials in scripts and stash files",
+            value: "Store credentials in scripts and stash files"
           },
           {
             label: "Eliminate authentication for administrators",
             value: "Eliminate authentication for administrators"
           },
           {
-            label: "Store credentials in scripts and stash files",
-            value: "Store credentials in scripts and stash files"
+            label: "Use a hardened credential vault with checkout/in/rotation and hardened logging",
+            value: "Use a hardened credential vault with checkout/in/rotation and hardened logging"
           }
         ],
         correctAnswer: "Use a hardened credential vault with checkout/in/rotation and hardened logging",
@@ -2766,20 +2766,20 @@
         type: "multiple-choice",
         choices: [
           {
-            label: "Data that cannot be found cannot be protected",
-            value: "Data that cannot be found cannot be protected"
-          },
-          {
-            label: "Discovery automatically encrypts data",
-            value: "Discovery automatically encrypts data"
-          },
-          {
             label: "Discovery eliminates classification",
             value: "Discovery eliminates classification"
           },
           {
             label: "Discovery replaces backups",
             value: "Discovery replaces backups"
+          },
+          {
+            label: "Discovery automatically encrypts data",
+            value: "Discovery automatically encrypts data"
+          },
+          {
+            label: "Data that cannot be found cannot be protected",
+            value: "Data that cannot be found cannot be protected"
           }
         ],
         correctAnswer: "Data that cannot be found cannot be protected",
@@ -2795,12 +2795,12 @@
             value: "You can have confidentiality without privacy, but not privacy without confidentiality"
           },
           {
-            label: "Privacy and confidentiality are identical",
-            value: "Privacy and confidentiality are identical"
-          },
-          {
             label: "Privacy requires no security controls",
             value: "Privacy requires no security controls"
+          },
+          {
+            label: "Privacy and confidentiality are identical",
+            value: "Privacy and confidentiality are identical"
           },
           {
             label: "Confidentiality is possible only for public data",
@@ -2816,16 +2816,16 @@
         type: "multiple-choice",
         choices: [
           {
+            label: "A public file share",
+            value: "A public file share"
+          },
+          {
             label: "Robust, scalable cryptographic key management",
             value: "Robust, scalable cryptographic key management"
           },
           {
             label: "A shorter password policy",
             value: "A shorter password policy"
-          },
-          {
-            label: "A public file share",
-            value: "A public file share"
           },
           {
             label: "A slower network link",
@@ -2866,8 +2866,8 @@
         type: "multi-select",
         choices: [
           {
-            label: "Data discovery/classification",
-            value: "discovery"
+            label: "Secure logs difficult for DBAs to alter",
+            value: "securelog"
           },
           {
             label: "Static or dynamic masking/tokenization",
@@ -2878,8 +2878,8 @@
             value: "sqli"
           },
           {
-            label: "Secure logs difficult for DBAs to alter",
-            value: "securelog"
+            label: "Data discovery/classification",
+            value: "discovery"
           }
         ],
         correctAnswer: "discovery,masking,securelog,sqli",
@@ -2891,10 +2891,6 @@
         type: "multiple-choice",
         choices: [
           {
-            label: "In a separate vault",
-            value: "In a separate vault"
-          },
-          {
             label: "In the customer\u2019s browser history",
             value: "In the customer\u2019s browser history"
           },
@@ -2905,6 +2901,10 @@
           {
             label: "It is not stored anywhere",
             value: "It is not stored anywhere"
+          },
+          {
+            label: "In a separate vault",
+            value: "In a separate vault"
           }
         ],
         correctAnswer: "In a separate vault",
@@ -2916,6 +2916,10 @@
         type: "multiple-choice",
         choices: [
           {
+            label: "Only password resets",
+            value: "Only password resets"
+          },
+          {
             label: "Exfiltration, modification, and/or destruction of important data",
             value: "Exfiltration, modification, and/or destruction of important data"
           },
@@ -2926,10 +2930,6 @@
           {
             label: "Only operating-system patching",
             value: "Only operating-system patching"
-          },
-          {
-            label: "Only password resets",
-            value: "Only password resets"
           }
         ],
         correctAnswer: "Exfiltration, modification, and/or destruction of important data",
@@ -2941,12 +2941,12 @@
         type: "multiple-choice",
         choices: [
           {
-            label: "Backups cannot support recovery if restoration fails when needed",
-            value: "Backups cannot support recovery if restoration fails when needed"
-          },
-          {
             label: "Testing automatically creates a hot standby",
             value: "Testing automatically creates a hot standby"
+          },
+          {
+            label: "Backups cannot support recovery if restoration fails when needed",
+            value: "Backups cannot support recovery if restoration fails when needed"
           },
           {
             label: "Backups only protect confidentiality",
@@ -2966,20 +2966,20 @@
         type: "multiple-choice",
         choices: [
           {
-            label: "CLEAR < PURGE < DESTROY",
-            value: "CLEAR < PURGE < DESTROY"
-          },
-          {
-            label: "DESTROY < CLEAR < PURGE",
-            value: "DESTROY < CLEAR < PURGE"
-          },
-          {
             label: "PURGE < CLEAR < DESTROY",
             value: "PURGE < CLEAR < DESTROY"
           },
           {
             label: "CLEAR < DESTROY < PURGE",
             value: "CLEAR < DESTROY < PURGE"
+          },
+          {
+            label: "CLEAR < PURGE < DESTROY",
+            value: "CLEAR < PURGE < DESTROY"
+          },
+          {
+            label: "DESTROY < CLEAR < PURGE",
+            value: "DESTROY < CLEAR < PURGE"
           }
         ],
         correctAnswer: "CLEAR < PURGE < DESTROY",
@@ -2991,12 +2991,12 @@
         type: "multiple-choice",
         choices: [
           {
-            label: "Control format/name/location and sandbox or quarantine files for malicious-content scanning",
-            value: "Control format/name/location and sandbox or quarantine files for malicious-content scanning"
-          },
-          {
             label: "Execute them to check whether they work",
             value: "Execute them to check whether they work"
+          },
+          {
+            label: "Control format/name/location and sandbox or quarantine files for malicious-content scanning",
+            value: "Control format/name/location and sandbox or quarantine files for malicious-content scanning"
           },
           {
             label: "Trust any file extension",
@@ -3016,20 +3016,20 @@
         type: "multi-select",
         choices: [
           {
-            label: "Collection limitation",
-            value: "collection"
+            label: "Use limitation",
+            value: "use"
           },
           {
-            label: "Data quality",
-            value: "quality"
+            label: "Collection limitation",
+            value: "collection"
           },
           {
             label: "Purpose specification",
             value: "purpose"
           },
           {
-            label: "Use limitation",
-            value: "use"
+            label: "Data quality",
+            value: "quality"
           }
         ],
         correctAnswer: "collection,purpose,quality,use",
@@ -3041,20 +3041,20 @@
         type: "multiple-choice",
         choices: [
           {
-            label: "The data controller",
-            value: "The data controller"
-          },
-          {
-            label: "The data processor only",
-            value: "The data processor only"
-          },
-          {
             label: "The data subject",
             value: "The data subject"
           },
           {
             label: "The certificate authority",
             value: "The certificate authority"
+          },
+          {
+            label: "The data controller",
+            value: "The data controller"
+          },
+          {
+            label: "The data processor only",
+            value: "The data processor only"
           }
         ],
         correctAnswer: "The data controller",
@@ -3066,20 +3066,20 @@
         type: "multiple-choice",
         choices: [
           {
-            label: "Availability",
-            value: "Availability"
-          },
-          {
             label: "Confidentiality",
             value: "Confidentiality"
           },
           {
-            label: "Non-repudiation",
-            value: "Non-repudiation"
+            label: "Availability",
+            value: "Availability"
           },
           {
             label: "Identity proofing",
             value: "Identity proofing"
+          },
+          {
+            label: "Non-repudiation",
+            value: "Non-repudiation"
           }
         ],
         correctAnswer: "Availability",
@@ -3091,20 +3091,20 @@
         type: "multiple-choice",
         choices: [
           {
-            label: "It uses many networked devices in a coordinated attack",
-            value: "It uses many networked devices in a coordinated attack"
-          },
-          {
             label: "It can only target DNS",
             value: "It can only target DNS"
           },
           {
-            label: "It always uses a single endpoint",
-            value: "It always uses a single endpoint"
-          },
-          {
             label: "It encrypts data at rest",
             value: "It encrypts data at rest"
+          },
+          {
+            label: "It uses many networked devices in a coordinated attack",
+            value: "It uses many networked devices in a coordinated attack"
+          },
+          {
+            label: "It always uses a single endpoint",
+            value: "It always uses a single endpoint"
           }
         ],
         correctAnswer: "It uses many networked devices in a coordinated attack",
@@ -3116,20 +3116,20 @@
         type: "multi-select",
         choices: [
           {
-            label: "Scan and patch endpoints/infrastructure",
-            value: "patch"
+            label: "Require strong authentication and PAM for remote administrators",
+            value: "pam"
           },
           {
             label: "Disable unused services",
             value: "asr"
           },
           {
-            label: "Rate-limit or throttle requests",
-            value: "ratelimit"
+            label: "Scan and patch endpoints/infrastructure",
+            value: "patch"
           },
           {
-            label: "Require strong authentication and PAM for remote administrators",
-            value: "pam"
+            label: "Rate-limit or throttle requests",
+            value: "ratelimit"
           }
         ],
         correctAnswer: "asr,pam,patch,ratelimit,",
@@ -3170,16 +3170,16 @@
             value: "Reduce DNS eavesdropping and manipulation by using HTTPS or TLS for remote resolution"
           },
           {
-            label: "Replace all DNS names with IP addresses",
-            value: "Replace all DNS names with IP addresses"
-          },
-          {
             label: "Digitally sign zone data",
             value: "Digitally sign zone data"
           },
           {
             label: "Map private addresses to public addresses",
             value: "Map private addresses to public addresses"
+          },
+          {
+            label: "Replace all DNS names with IP addresses",
+            value: "Replace all DNS names with IP addresses"
           }
         ],
         correctAnswer: "Reduce DNS eavesdropping and manipulation by using HTTPS or TLS for remote resolution",
@@ -3191,20 +3191,20 @@
         type: "multiple-choice",
         choices: [
           {
-            label: "Conserving limited IPv4 addresses",
-            value: "Conserving limited IPv4 addresses"
-          },
-          {
-            label: "Providing complete network security",
-            value: "Providing complete network security"
-          },
-          {
             label: "Signing DNS records",
             value: "Signing DNS records"
           },
           {
             label: "Detecting malware",
             value: "Detecting malware"
+          },
+          {
+            label: "Conserving limited IPv4 addresses",
+            value: "Conserving limited IPv4 addresses"
+          },
+          {
+            label: "Providing complete network security",
+            value: "Providing complete network security"
           }
         ],
         correctAnswer: "Conserving limited IPv4 addresses",
@@ -3216,20 +3216,20 @@
         type: "multiple-choice",
         choices: [
           {
-            label: "It operates at the Network/Internet layer",
-            value: "It operates at the Network/Internet layer"
-          },
-          {
             label: "It operates only in application code",
             value: "It operates only in application code"
+          },
+          {
+            label: "It uses no security association",
+            value: "It uses no security association"
           },
           {
             label: "It operates only on physical media",
             value: "It operates only on physical media"
           },
           {
-            label: "It uses no security association",
-            value: "It uses no security association"
+            label: "It operates at the Network/Internet layer",
+            value: "It operates at the Network/Internet layer"
           }
         ],
         correctAnswer: "It operates at the Network/Internet layer",
@@ -3241,20 +3241,20 @@
         type: "multiple-choice",
         choices: [
           {
-            label: "Evaluates endpoint security state and can block, quarantine, or reduce access until compliant",
-            value: "Evaluates endpoint security state and can block, quarantine, or reduce access until compliant"
-          },
-          {
-            label: "Assigns every device administrator rights",
-            value: "Assigns every device administrator rights"
+            label: "Eliminates the need for a guest network",
+            value: "Eliminates the need for a guest network"
           },
           {
             label: "Encrypts every database backup",
             value: "Encrypts every database backup"
           },
           {
-            label: "Eliminates the need for a guest network",
-            value: "Eliminates the need for a guest network"
+            label: "Assigns every device administrator rights",
+            value: "Assigns every device administrator rights"
+          },
+          {
+            label: "Evaluates endpoint security state and can block, quarantine, or reduce access until compliant",
+            value: "Evaluates endpoint security state and can block, quarantine, or reduce access until compliant"
           }
         ],
         correctAnswer: "Evaluates endpoint security state and can block, quarantine, or reduce access until compliant",
@@ -3266,20 +3266,20 @@
         type: "multiple-choice",
         choices: [
           {
-            label: "They usually cannot inspect encrypted traffic and can be overwhelmed",
-            value: "They usually cannot inspect encrypted traffic and can be overwhelmed"
-          },
-          {
             label: "They cannot analyze any logs",
             value: "They cannot analyze any logs"
           },
           {
-            label: "They automatically patch every endpoint",
-            value: "They automatically patch every endpoint"
+            label: "They usually cannot inspect encrypted traffic and can be overwhelmed",
+            value: "They usually cannot inspect encrypted traffic and can be overwhelmed"
           },
           {
             label: "They cannot monitor network activity",
             value: "They cannot monitor network activity"
+          },
+          {
+            label: "They automatically patch every endpoint",
+            value: "They automatically patch every endpoint"
           }
         ],
         correctAnswer: "They usually cannot inspect encrypted traffic and can be overwhelmed",
@@ -3291,20 +3291,20 @@
         type: "multiple-choice",
         choices: [
           {
-            label: "An IPS can attempt to prevent a detected threat from succeeding",
-            value: "An IPS can attempt to prevent a detected threat from succeeding"
+            label: "An IPS cannot run in learning mode",
+            value: "An IPS cannot run in learning mode"
           },
           {
             label: "An IPS never sees network traffic",
             value: "An IPS never sees network traffic"
           },
           {
-            label: "An IPS cannot run in learning mode",
-            value: "An IPS cannot run in learning mode"
-          },
-          {
             label: "An IPS only writes audit reports",
             value: "An IPS only writes audit reports"
+          },
+          {
+            label: "An IPS can attempt to prevent a detected threat from succeeding",
+            value: "An IPS can attempt to prevent a detected threat from succeeding"
           }
         ],
         correctAnswer: "An IPS can attempt to prevent a detected threat from succeeding",
@@ -3316,20 +3316,20 @@
         type: "multiple-choice",
         choices: [
           {
-            label: "Open ports on an endpoint or network for inventory/mitigation or tailored attacks",
-            value: "Open ports on an endpoint or network for inventory/mitigation or tailored attacks"
-          },
-          {
-            label: "Only encrypted DNS records",
-            value: "Only encrypted DNS records"
-          },
-          {
             label: "Biometric templates",
             value: "Biometric templates"
           },
           {
+            label: "Open ports on an endpoint or network for inventory/mitigation or tailored attacks",
+            value: "Open ports on an endpoint or network for inventory/mitigation or tailored attacks"
+          },
+          {
             label: "Database token vaults",
             value: "Database token vaults"
+          },
+          {
+            label: "Only encrypted DNS records",
+            value: "Only encrypted DNS records"
           }
         ],
         correctAnswer: "Open ports on an endpoint or network for inventory/mitigation or tailored attacks",
@@ -3341,16 +3341,16 @@
         type: "multi-select",
         choices: [
           {
-            label: "Asset discovery and inventory",
-            value: "inventory"
-          },
-          {
             label: "Patch and configuration management",
             value: "patching"
           },
           {
             label: "Policy/device management including BYOD",
             value: "policy"
+          },
+          {
+            label: "Asset discovery and inventory",
+            value: "inventory"
           },
           {
             label: "Integration with the SOC",
@@ -3793,7 +3793,7 @@
             value: "Both static and dynamic analysis require the program to be executed to check properties."
           }
         ],
-        correctAnswer: "Static analysis requires the program to run, while dynamic analysis does not.",
+        correctAnswer: "Static analysis verifies properties by analyzing the software\u2019s implementation logic without execution, while dynamic analysis verifies properties during execution using runtime data.",
         explanation: "don't look at me dude i just work here."
       },
       {
@@ -3822,7 +3822,7 @@
         explanation: "don't look at me dude i just work here."
       },
       {
-        id: 10,
+        id: 16,
         prompt: "Some fundamental security & privacy concepts: match the description on the left with the best answer on the right.\n These need protection",
         type: "multiple-choice",
         choices: [
@@ -3855,7 +3855,7 @@
         explanation: "don't look at me dude i just work here."
       },
       {
-        id: 11,
+        id: 17,
         prompt: "Some fundamental security & privacy concepts: match the description on the left with the best answer on the right.\n A weakness/flaw",
         type: "multiple-choice",
         choices: [
@@ -3888,7 +3888,7 @@
         explanation: "don't look at me dude i just work here."
       },
       {
-        id: 12,
+        id: 18,
         prompt: "Some fundamental security & privacy concepts: match the description on the left with the best answer on the right.\n A method to take advantage of a weakness/flaw",
         type: "multiple-choice",
         choices: [
@@ -3921,7 +3921,7 @@
         explanation: "don't look at me dude i just work here."
       },
       {
-        id: 13,
+        id: 19,
         prompt: "Some fundamental security & privacy concepts: match the description on the left with the best answer on the right.\n The probability of the successful use of an exploit",
         type: "multiple-choice",
         choices: [
@@ -3954,7 +3954,7 @@
         explanation: "don't look at me dude i just work here."
       },
       {
-        id: 14,
+        id: 20,
         prompt: "Some fundamental security & privacy concepts: match the description on the left with the best answer on the right.\n The product of a threat and its impact to targeted assets",
         type: "multiple-choice",
         choices: [
@@ -3987,7 +3987,7 @@
         explanation: "don't look at me dude i just work here."
       },
       {
-        id: 15,
+        id: 21,
         prompt: "Risk management: match the description on the left with the best answer on the right.\n Don't engage in things representing unacceptable risk",
         type: "multiple-choice",
         choices: [
@@ -4016,7 +4016,7 @@
         explanation: "don't look at me dude i just work here."
       },
       {
-        id: 16,
+        id: 22,
         prompt: "Risk management: match the description on the left with the best answer on the right.\n Move some risk to third parties",
         type: "multiple-choice",
         choices: [
@@ -4045,7 +4045,7 @@
         explanation: "don't look at me dude i just work here."
       },
       {
-        id: 17,
+        id: 23,
         prompt: "Risk management: match the description on the left with the best answer on the right.\n Reduce risk with technical and non-technical security controls",
         type: "multiple-choice",
         choices: [
@@ -4074,7 +4074,7 @@
         explanation: "don't look at me dude i just work here."
       },
       {
-        id: 18,
+        id: 24,
         prompt: "Risk management: match the description on the left with the best answer on the right.\n What you do with any residual risk",
         type: "multiple-choice",
         choices: [
@@ -4103,7 +4103,7 @@
         explanation: "don't look at me dude i just work here."
       },
       {
-        id: 19,
+        id: 25,
         prompt: "Technical and non-technical security controls are sometimes described in terms of PPT (People, Process and Technology). Match the left description of a control with its type on the right.\n Safe web browsing employee orientation",
         type: "multiple-choice",
         choices: [
@@ -4128,7 +4128,7 @@
         explanation: "don't look at me dude i just work here."
       },
       {
-        id: 20,
+        id: 26,
         prompt: "Technical and non-technical security controls are sometimes described in terms of PPT (People, Process and Technology). Match the left description of a control with its type on the right.\n Payment Card Industry-Data Security Standard audit",
         type: "multiple-choice",
         choices: [
@@ -4153,7 +4153,7 @@
         explanation: "don't look at me dude i just work here."
       },
       {
-        id: 21,
+        id: 27,
         prompt: "Technical and non-technical security controls are sometimes described in terms of PPT (People, Process and Technology). Match the left description of a control with its type on the right.\n Passkey strong authentication",
         type: "multiple-choice",
         choices: [
@@ -4178,7 +4178,7 @@
         explanation: "don't look at me dude i just work here."
       },
       {
-        id: 22,
+        id: 28,
         prompt: "When you create an application that accepts users' files as input, you must do which of the following things to protect the application?",
         type: "multi-select",
         choices: [
@@ -4205,7 +4205,7 @@
         ]
       },
       {
-        id: 23,
+        id: 29,
         prompt: "This security control is invoked before letting an endpoint connect to a network.",
         type: "multiple-choice",
         choices: [
@@ -4226,11 +4226,15 @@
         explanation: "pretty self evident? if not. please don't yell at me >_<"
       },
       {
-        id: 24,
+        id: 30,
         prompt: "Match the description of why an Intrusion Detection System (IDS) raises an alarm with its core methodology/approach.\n Events match known bad patterns",
         type: "multiple-choice",
         choices: [
           {
+            label: "signature based",
+            value: "(signature based)"
+          },
+          {
             label: "specification based",
             value: "(specification based)"
           },
@@ -4239,19 +4243,31 @@
             value: "(anomaly based)"
           },
           {
-            label: "specification based",
-            value: "(specification based)"
+            label: "rate-throttling",
+            value: "(rate-throttling)"
+          },
+          {
+            label: "DDoS",
+            value: "(DDoS)"
+          },
+          {
+            label: "session termination",
+            value: "(session termination)"
           }
         ],
-        correctAnswer: "(specification based)",
+        correctAnswer: "(signature based)",
         explanation: "don't look at me dude i just work here."
       },
       {
-        id: 25,
+        id: 31,
         prompt: "Match the description of why an Intrusion Detection System (IDS) raises an alarm with its core methodology/approach.\n Events deviate from defined good patterns",
         type: "multiple-choice",
         choices: [
           {
+            label: "signature based",
+            value: "(signature based)"
+          },
+          {
             label: "specification based",
             value: "(specification based)"
           },
@@ -4260,18 +4276,30 @@
             value: "(anomaly based)"
           },
           {
-            label: "specification based",
-            value: "(specification based)"
+            label: "rate-throttling",
+            value: "(rate-throttling)"
+          },
+          {
+            label: "DDoS",
+            value: "(DDoS)"
+          },
+          {
+            label: "session termination",
+            value: "(session termination)"
           }
         ],
         correctAnswer: "(specification based)",
         explanation: "don't look at me dude i just work here."
       },
       {
-        id: 26,
+        id: 32,
         prompt: "Match the description of why an Intrusion Detection System (IDS) raises an alarm with its core methodology/approach.\n Events deviate from average/learned patterns",
         type: "multiple-choice",
         choices: [
+          {
+            label: "signature based",
+            value: "(signature based)"
+          },
           {
             label: "specification based",
             value: "(specification based)"
@@ -4281,8 +4309,16 @@
             value: "(anomaly based)"
           },
           {
-            label: "specification based",
-            value: "(specification based)"
+            label: "rate-throttling",
+            value: "(rate-throttling)"
+          },
+          {
+            label: "DDoS",
+            value: "(DDoS)"
+          },
+          {
+            label: "session termination",
+            value: "(session termination)"
           }
         ],
         correctAnswer: "(anomaly based)",
@@ -4300,7 +4336,7 @@
     Linear_Algebra_314_final_practice_2_default,
     Linear_Algebra_reci_practice_default,
     testing_multi_select_choice_default,
-    csce_469_midterm_practice_security_default,
+    csce_469_midterm_practice_default,
     csce_469_2026_real_questions_practice_default
     // Add more modules here, e.g.:
     // myNewModule as Module,

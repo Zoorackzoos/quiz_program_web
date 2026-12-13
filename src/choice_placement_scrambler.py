@@ -21,8 +21,6 @@ import random
 import sys
 from pathlib import Path
 
-from sympy.codegen.ast import continue_
-
 """
 # Optional: paste a choices array here instead of entering it when the script runs.
 # Example:
@@ -54,16 +52,6 @@ def get_choices(
         print(tab_amount_get_choices,"json_file_path =", json_file_path_get_choices)
 
         exit(403)
-
-        #idk why it thinks this is sql. it's not
-        """
-        with open(json_file_path_get_choices, "r", encoding="utf-8") as file:
-            data = json.load(file)
-
-        questions = data["questions"]
-        for question in questions:
-            print(question)
-        """
 
     else:
         print(tab_amount_get_choices,"json_file_path was None")
@@ -160,7 +148,7 @@ if __name__ == "__main__":
     path_to_json_file = (
         Path(__file__).resolve().parents[1]
         / "modules"
-        / "csce-469-midterm-practice.json"
+        / "csce-469-final-practace.json"
     )
     if path_to_json_file.is_file():
         print(tab_amount,"found the file. continuing.")
