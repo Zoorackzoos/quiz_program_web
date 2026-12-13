@@ -22,7 +22,7 @@ import LinearAlgebra314FinalPractice1 from "./Linear-Algebra-314-final-practice-
 import LinearAlgebra314FinalPractice2 from "./Linear-Algebra-314-final-practice-2.json"
 import LinearAlgebraReciPractice from "./Linear-Algebra-reci-practice.json"
 import TestingMultiSelectChoice from "./testing-multi-select-choice.json"
-import csce469MidtermPacticeSecurity from "./csce-469-midterm-practice-security.json"
+import csce469MidtermPacticeSecurity from "./csce-469-midterm-practice.json"
 import csce4692026RealQuestionsPractice from "./csce-469-2026-real-questions-practice.json"
 
 // -- Add every imported module to this array --
