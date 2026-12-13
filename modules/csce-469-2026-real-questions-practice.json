@@ -427,7 +427,7 @@
           "value": "Both static and dynamic analysis require the program to be executed to check properties."
         }
       ],
-      "correctAnswer": "Static analysis requires the program to run, while dynamic analysis does not.",
+      "correctAnswer": "Static analysis verifies properties by analyzing the software’s implementation logic without execution, while dynamic analysis verifies properties during execution using runtime data.",
       "explanation": "don't look at me dude i just work here."
     },
     {
@@ -456,7 +456,7 @@
       "explanation": "don't look at me dude i just work here."
     },
     {
-      "id": 10,
+      "id": 16,
       "prompt": "Some fundamental security & privacy concepts: match the description on the left with the best answer on the right.\n These need protection",
       "type": "multiple-choice",
       "choices": [
@@ -489,7 +489,7 @@
       "explanation": "don't look at me dude i just work here."
     },
     {
-      "id": 11,
+      "id": 17,
       "prompt": "Some fundamental security & privacy concepts: match the description on the left with the best answer on the right.\n A weakness/flaw",
       "type": "multiple-choice",
       "choices": [
@@ -522,7 +522,7 @@
       "explanation": "don't look at me dude i just work here."
     },
     {
-      "id": 12,
+      "id": 18,
       "prompt": "Some fundamental security & privacy concepts: match the description on the left with the best answer on the right.\n A method to take advantage of a weakness/flaw",
       "type": "multiple-choice",
       "choices": [
@@ -555,7 +555,7 @@
       "explanation": "don't look at me dude i just work here."
     },
     {
-      "id": 13,
+      "id": 19,
       "prompt": "Some fundamental security & privacy concepts: match the description on the left with the best answer on the right.\n The probability of the successful use of an exploit",
       "type": "multiple-choice",
       "choices": [
@@ -588,7 +588,7 @@
       "explanation": "don't look at me dude i just work here."
     },
     {
-      "id": 14,
+      "id": 20,
       "prompt": "Some fundamental security & privacy concepts: match the description on the left with the best answer on the right.\n The product of a threat and its impact to targeted assets",
       "type": "multiple-choice",
       "choices": [
@@ -621,7 +621,7 @@
       "explanation": "don't look at me dude i just work here."
     },
     {
-      "id": 15,
+      "id": 21,
       "prompt": "Risk management: match the description on the left with the best answer on the right.\n Don't engage in things representing unacceptable risk",
       "type": "multiple-choice",
       "choices": [
@@ -650,7 +650,7 @@
       "explanation": "don't look at me dude i just work here."
     },
     {
-      "id": 16,
+      "id": 22,
       "prompt": "Risk management: match the description on the left with the best answer on the right.\n Move some risk to third parties",
       "type": "multiple-choice",
       "choices": [
@@ -679,7 +679,7 @@
       "explanation": "don't look at me dude i just work here."
     },
     {
-      "id": 17,
+      "id": 23,
       "prompt": "Risk management: match the description on the left with the best answer on the right.\n Reduce risk with technical and non-technical security controls",
       "type": "multiple-choice",
       "choices": [
@@ -708,7 +708,7 @@
       "explanation": "don't look at me dude i just work here."
     },
     {
-      "id": 18,
+      "id": 24,
       "prompt": "Risk management: match the description on the left with the best answer on the right.\n What you do with any residual risk",
       "type": "multiple-choice",
       "choices": [
@@ -737,7 +737,7 @@
       "explanation": "don't look at me dude i just work here."
     },
     {
-      "id": 19,
+      "id": 25,
       "prompt": "Technical and non-technical security controls are sometimes described in terms of PPT (People, Process and Technology). Match the left description of a control with its type on the right.\n Safe web browsing employee orientation",
       "type": "multiple-choice",
       "choices": [
@@ -762,7 +762,7 @@
       "explanation": "don't look at me dude i just work here."
     },
     {
-      "id": 20,
+      "id": 26,
       "prompt": "Technical and non-technical security controls are sometimes described in terms of PPT (People, Process and Technology). Match the left description of a control with its type on the right.\n Payment Card Industry-Data Security Standard audit",
       "type": "multiple-choice",
       "choices": [
@@ -787,7 +787,7 @@
       "explanation": "don't look at me dude i just work here."
     },
     {
-      "id": 21,
+      "id": 27,
       "prompt": "Technical and non-technical security controls are sometimes described in terms of PPT (People, Process and Technology). Match the left description of a control with its type on the right.\n Passkey strong authentication",
       "type": "multiple-choice",
       "choices": [
@@ -812,7 +812,7 @@
       "explanation": "don't look at me dude i just work here."
     },
     {
-      "id": 22,
+      "id": 28,
       "prompt": "When you create an application that accepts users' files as input, you must do which of the following things to protect the application?",
       "type": "multi-select",
       "choices": [
@@ -839,7 +839,7 @@
       ]
     },
     {
-      "id": 23,
+      "id": 29,
       "prompt": "This security control is invoked before letting an endpoint connect to a network.",
       "type": "multiple-choice",
       "choices": [
@@ -860,11 +860,15 @@
       "explanation": "pretty self evident? if not. please don't yell at me >_<"
     },
     {
-      "id": 24,
+      "id": 30,
       "prompt": "Match the description of why an Intrusion Detection System (IDS) raises an alarm with its core methodology/approach.\n Events match known bad patterns",
       "type": "multiple-choice",
       "choices": [
         {
+          "label": "signature based",
+          "value": "(signature based)"
+        },
+        {
           "label": "specification based",
           "value": "(specification based)"
         },
@@ -873,19 +877,31 @@
           "value": "(anomaly based)"
         },
         {
-          "label": "specification based",
-          "value": "(specification based)"
+          "label": "rate-throttling",
+          "value": "(rate-throttling)"
+        },
+        {
+          "label": "DDoS",
+          "value": "(DDoS)"
+        },
+        {
+          "label": "session termination",
+          "value": "(session termination)"
         }
       ],
-      "correctAnswer": "(specification based)",
+      "correctAnswer": "(signature based)",
       "explanation": "don't look at me dude i just work here."
     },
     {
-      "id": 25,
+      "id": 31,
       "prompt": "Match the description of why an Intrusion Detection System (IDS) raises an alarm with its core methodology/approach.\n Events deviate from defined good patterns",
       "type": "multiple-choice",
       "choices": [
         {
+          "label": "signature based",
+          "value": "(signature based)"
+        },
+        {
           "label": "specification based",
           "value": "(specification based)"
         },
@@ -894,18 +910,30 @@
           "value": "(anomaly based)"
         },
         {
-          "label": "specification based",
-          "value": "(specification based)"
+          "label": "rate-throttling",
+          "value": "(rate-throttling)"
+        },
+        {
+          "label": "DDoS",
+          "value": "(DDoS)"
+        },
+        {
+          "label": "session termination",
+          "value": "(session termination)"
         }
       ],
       "correctAnswer": "(specification based)",
       "explanation": "don't look at me dude i just work here."
     },
     {
-      "id": 26,
+      "id": 32,
       "prompt": "Match the description of why an Intrusion Detection System (IDS) raises an alarm with its core methodology/approach.\n Events deviate from average/learned patterns",
       "type": "multiple-choice",
       "choices": [
+        {
+          "label": "signature based",
+          "value": "(signature based)"
+        },
         {
           "label": "specification based",
           "value": "(specification based)"
@@ -915,8 +943,16 @@
           "value": "(anomaly based)"
         },
         {
-          "label": "specification based",
-          "value": "(specification based)"
+          "label": "rate-throttling",
+          "value": "(rate-throttling)"
+        },
+        {
+          "label": "DDoS",
+          "value": "(DDoS)"
+        },
+        {
+          "label": "session termination",
+          "value": "(session termination)"
         }
       ],
       "correctAnswer": "(anomaly based)",
